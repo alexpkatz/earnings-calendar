@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-11-30T23:41:36.864Z",
+ "refreshedAt": "2026-12-01T07:56:55.652Z",
  "data": {
   "DIS": {
    "price": 128.59,
@@ -824,9 +824,9 @@ window.LIVE = {
    ]
   },
   "CBSH": {
-   "price": 53.73,
-   "perf30": 0,
-   "perf60": 0,
+   "price": 51.17,
+   "perf30": -2.42,
+   "perf60": -2.01,
    "currency": "USD",
    "name": "Commerce Bancshares, Inc.",
    "earnings": [
@@ -1179,9 +1179,9 @@ window.LIVE = {
    "earnings": []
   },
   "IDXX": {
-   "price": 709.23,
+   "price": 709.24,
    "perf30": 28.67,
-   "perf60": 36.98,
+   "perf60": 36.99,
    "currency": "USD",
    "name": "IDEXX Laboratories, Inc.",
    "earnings": []
@@ -2639,14 +2639,7 @@ window.LIVE = {
    "perf60": 1.15,
    "currency": "USD",
    "name": "Rubrik, Inc.",
-   "earnings": [
-    {
-     "date": "2026-11-30",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "RGTI": {
    "price": 8.91,
