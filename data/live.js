@@ -1,18 +1,18 @@
 window.LIVE = {
- "refreshedAt": "2026-12-03T19:05:43.664Z",
+ "refreshedAt": "2026-12-04T19:27:16.049Z",
  "data": {
   "DIS": {
-   "price": 129.73,
-   "perf30": 13.61,
-   "perf60": 25.21,
+   "price": 129.8,
+   "perf30": 9.12,
+   "perf60": 25.28,
    "currency": "USD",
    "name": "The Walt Disney Company",
    "earnings": []
   },
   "GOOGL": {
-   "price": 291.1,
-   "perf30": 3.95,
-   "perf60": -15.98,
+   "price": 285.89,
+   "perf30": -1.05,
+   "perf60": -17.48,
    "currency": "USD",
    "name": "Alphabet Inc.",
    "earnings": [
@@ -25,17 +25,17 @@ window.LIVE = {
    ]
   },
   "META": {
-   "price": 630.4,
-   "perf30": 1.51,
-   "perf60": -15.03,
+   "price": 627.8,
+   "perf30": -0.35,
+   "perf60": -15.38,
    "currency": "USD",
    "name": "Meta Platforms, Inc.",
    "earnings": []
   },
   "NFLX": {
-   "price": 58.83,
-   "perf30": -7.23,
-   "perf60": -12.84,
+   "price": 58.75,
+   "perf30": -11.5,
+   "perf60": -12.96,
    "currency": "USD",
    "name": "Netflix, Inc.",
    "earnings": [
@@ -48,24 +48,24 @@ window.LIVE = {
    ]
   },
   "OMC": {
-   "price": 92.21,
-   "perf30": 10.86,
-   "perf60": 22.53,
+   "price": 94,
+   "perf30": 7.42,
+   "perf60": 24.92,
    "currency": "USD",
    "name": "Omnicom Group Inc.",
    "earnings": []
   },
   "TKO": {
-   "price": 202.85,
-   "perf30": 8.36,
-   "perf60": 14.58,
+   "price": 207.29,
+   "perf30": 7.14,
+   "perf60": 17.09,
    "currency": "USD",
    "name": "TKO Group Holdings, Inc.",
    "earnings": []
   },
   "TMUS": {
    "price": 168.37,
-   "perf30": 9.04,
+   "perf30": 5.78,
    "perf60": 2.27,
    "currency": "USD",
    "name": "T-Mobile US, Inc.",
@@ -79,9 +79,9 @@ window.LIVE = {
    ]
   },
   "VZ": {
-   "price": 47.46,
-   "perf30": 4.91,
-   "perf60": 3.51,
+   "price": 48.29,
+   "perf30": 4.6,
+   "perf60": 5.33,
    "currency": "USD",
    "name": "Verizon Communications Inc.",
    "earnings": [
@@ -94,41 +94,41 @@ window.LIVE = {
    ]
   },
   "MTCH": {
-   "price": 41.28,
-   "perf30": 7.22,
-   "perf60": 2.36,
+   "price": 42.34,
+   "perf30": 5.3,
+   "perf60": 4.98,
    "currency": "USD",
    "name": "Match Group, Inc.",
    "earnings": []
   },
   "SPOT": {
-   "price": 625.97,
-   "perf30": 4.31,
-   "perf60": 29.59,
+   "price": 636.1,
+   "perf30": 1.35,
+   "perf60": 31.69,
    "currency": "USD",
    "name": "Spotify Technology S.A.",
    "earnings": []
   },
   "ABNB": {
-   "price": 182.05,
-   "perf30": 9.04,
-   "perf60": 10.96,
+   "price": 181.01,
+   "perf30": 2.63,
+   "perf60": 10.32,
    "currency": "USD",
    "name": "Airbnb, Inc.",
    "earnings": []
   },
   "AMZN": {
-   "price": 258.86,
-   "perf30": 3.26,
-   "perf60": 2.97,
+   "price": 254.83,
+   "perf30": -4.21,
+   "perf60": 1.36,
    "currency": "USD",
    "name": "Amazon.com, Inc.",
    "earnings": []
   },
   "AZO": {
-   "price": 3154.62,
-   "perf30": -1.42,
-   "perf60": 12.35,
+   "price": 3130.95,
+   "perf30": -5.85,
+   "perf60": 11.51,
    "currency": "USD",
    "name": "AutoZone, Inc.",
    "earnings": [
@@ -147,41 +147,41 @@ window.LIVE = {
    ]
   },
   "BBY": {
-   "price": 104.83,
-   "perf30": 11.68,
-   "perf60": 19.96,
+   "price": 105.84,
+   "perf30": 4.42,
+   "perf60": 21.11,
    "currency": "USD",
    "name": "Best Buy Co., Inc.",
    "earnings": []
   },
   "BKNG": {
-   "price": 147.97,
-   "perf30": -4.95,
-   "perf60": -6.54,
+   "price": 151.3,
+   "perf30": -11.5,
+   "perf60": -4.44,
    "currency": "USD",
    "name": "Booking Holdings Inc.",
    "earnings": []
   },
   "BURL": {
-   "price": 231.25,
-   "perf30": -3.61,
-   "perf60": -14.92,
+   "price": 225.93,
+   "perf30": -12.56,
+   "perf60": -16.88,
    "currency": "USD",
    "name": "Burlington Stores, Inc.",
    "earnings": []
   },
   "CMG": {
-   "price": 38.47,
-   "perf30": 15.66,
-   "perf60": 24.7,
+   "price": 38.76,
+   "perf30": 10.1,
+   "perf60": 25.62,
    "currency": "USD",
    "name": "Chipotle Mexican Grill, Inc.",
    "earnings": []
   },
   "DHI": {
-   "price": 146.81,
-   "perf30": 1.09,
-   "perf60": 10.19,
+   "price": 149.6,
+   "perf30": -4.71,
+   "perf60": 12.29,
    "currency": "USD",
    "name": "D.R. Horton, Inc.",
    "earnings": [
@@ -194,17 +194,17 @@ window.LIVE = {
    ]
   },
   "DKS": {
-   "price": 146.66,
-   "perf30": 6.99,
-   "perf60": 6.95,
+   "price": 143.28,
+   "perf30": -2.96,
+   "perf60": 4.48,
    "currency": "USD",
    "name": "DICK'S Sporting Goods, Inc.",
    "earnings": []
   },
   "GM": {
-   "price": 81.11,
-   "perf30": -8.18,
-   "perf60": 1.1,
+   "price": 83.89,
+   "perf30": -9.24,
+   "perf60": 4.56,
    "currency": "USD",
    "name": "General Motors Company",
    "earnings": [
@@ -217,9 +217,9 @@ window.LIVE = {
    ]
   },
   "GPC": {
-   "price": 122,
-   "perf30": -1.83,
-   "perf60": -3.36,
+   "price": 125.25,
+   "perf30": -0.91,
+   "perf60": -0.78,
    "currency": "USD",
    "name": "Genuine Parts Company",
    "earnings": [
@@ -232,65 +232,65 @@ window.LIVE = {
    ]
   },
   "HD": {
-   "price": 354.62,
-   "perf30": 6.28,
-   "perf60": 26.13,
+   "price": 357.77,
+   "perf30": 0.66,
+   "perf60": 27.25,
    "currency": "USD",
    "name": "The Home Depot, Inc.",
    "earnings": []
   },
   "LOW": {
-   "price": 237.45,
-   "perf30": 11.28,
-   "perf60": 32.28,
+   "price": 240.09,
+   "perf30": 4.67,
+   "perf60": 33.75,
    "currency": "USD",
    "name": "Lowe's Companies, Inc.",
    "earnings": []
   },
   "MCD": {
-   "price": 279.67,
-   "perf30": 6.32,
-   "perf60": 20.01,
+   "price": 283.54,
+   "perf30": 1.19,
+   "perf60": 21.67,
    "currency": "USD",
    "name": "McDonald's Corporation",
    "earnings": []
   },
   "ORLY": {
-   "price": 91.64,
-   "perf30": 1.83,
-   "perf60": 9.22,
+   "price": 90.83,
+   "perf30": -1.64,
+   "perf60": 8.26,
    "currency": "USD",
    "name": "O'Reilly Automotive, Inc.",
    "earnings": []
   },
   "ROST": {
-   "price": 205.48,
-   "perf30": -11.28,
-   "perf60": -9.23,
+   "price": 204.59,
+   "perf30": -16.75,
+   "perf60": -9.62,
    "currency": "USD",
    "name": "Ross Stores, Inc.",
    "earnings": []
   },
   "SBUX": {
-   "price": 109.79,
-   "perf30": 4.8,
-   "perf60": 16.27,
+   "price": 109.43,
+   "perf30": -0.25,
+   "perf60": 15.88,
    "currency": "USD",
    "name": "Starbucks Corporation",
    "earnings": []
   },
   "TJX": {
-   "price": 137.27,
-   "perf30": -0.26,
-   "perf60": 2.13,
+   "price": 138.89,
+   "perf30": -4.05,
+   "perf60": 3.33,
    "currency": "USD",
    "name": "The TJX Companies, Inc.",
    "earnings": []
   },
   "TSCO": {
-   "price": 37.63,
-   "perf30": 7.19,
-   "perf60": 19.75,
+   "price": 37.03,
+   "perf30": 1.24,
+   "perf60": 17.87,
    "currency": "USD",
    "name": "Tractor Supply Company",
    "earnings": [
@@ -303,9 +303,9 @@ window.LIVE = {
    ]
   },
   "TSLA": {
-   "price": 427.04,
-   "perf30": 7.16,
-   "perf60": 12.75,
+   "price": 412.15,
+   "perf30": 7,
+   "perf60": 8.82,
    "currency": "USD",
    "name": "Tesla, Inc.",
    "earnings": [
@@ -318,24 +318,17 @@ window.LIVE = {
    ]
   },
   "ULTA": {
-   "price": 642.79,
-   "perf30": 1.24,
-   "perf60": 18.44,
+   "price": 672.22,
+   "perf30": 1.74,
+   "perf60": 23.86,
    "currency": "USD",
    "name": "Ulta Beauty, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "NKE": {
-   "price": 35.67,
-   "perf30": -7.31,
-   "perf60": 5.02,
+   "price": 35.01,
+   "perf30": -13.55,
+   "perf60": 3.08,
    "currency": "USD",
    "name": "NIKE, Inc.",
    "earnings": [
@@ -354,17 +347,17 @@ window.LIVE = {
    ]
   },
   "UBER": {
-   "price": 65.19,
-   "perf30": -2.12,
-   "perf60": -6.17,
+   "price": 64.7,
+   "perf30": -7.4,
+   "perf60": -6.88,
    "currency": "USD",
    "name": "Uber Technologies, Inc.",
    "earnings": []
   },
   "POOL": {
-   "price": 217.28,
-   "perf30": 4.84,
-   "perf60": 36.35,
+   "price": 218.86,
+   "perf30": -0.18,
+   "perf60": 37.35,
    "currency": "USD",
    "name": "Pool Corporation",
    "earnings": [
@@ -377,41 +370,41 @@ window.LIVE = {
    ]
   },
   "DLTR": {
-   "price": 146.73,
-   "perf30": 9.44,
-   "perf60": 29.63,
+   "price": 151.62,
+   "perf30": 3.14,
+   "perf60": 33.95,
    "currency": "USD",
    "name": "Dollar Tree, Inc.",
    "earnings": []
   },
   "LII": {
-   "price": 360.07,
-   "perf30": 3.92,
-   "perf60": -0.3,
+   "price": 365.03,
+   "perf30": 1.69,
+   "perf60": 1.07,
    "currency": "USD",
    "name": "Lennox International Inc.",
    "earnings": []
   },
   "CHD": {
-   "price": 113.04,
-   "perf30": 3.55,
-   "perf60": 18.17,
+   "price": 113.82,
+   "perf30": 1.59,
+   "perf60": 18.98,
    "currency": "USD",
    "name": "Church & Dwight Co., Inc.",
    "earnings": []
   },
   "CL": {
-   "price": 98.22,
-   "perf30": 2.72,
-   "perf60": 13.96,
+   "price": 98.55,
+   "perf30": -0.21,
+   "perf60": 14.34,
    "currency": "USD",
    "name": "Colgate-Palmolive Company",
    "earnings": []
   },
   "COST": {
-   "price": 1097.1,
-   "perf30": 7.64,
-   "perf60": 18.8,
+   "price": 1102.15,
+   "perf30": 5.32,
+   "perf60": 19.34,
    "currency": "USD",
    "name": "Costco Wholesale Corporation",
    "earnings": [
@@ -430,55 +423,41 @@ window.LIVE = {
    ]
   },
   "DG": {
-   "price": 132.18,
-   "perf30": 1.27,
-   "perf60": 10.78,
+   "price": 136.55,
+   "perf30": -3.59,
+   "perf60": 14.44,
    "currency": "USD",
    "name": "Dollar General Corporation",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "BMO",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "KO": {
-   "price": 94.93,
-   "perf30": 0.13,
-   "perf60": 9.73,
+   "price": 95.07,
+   "perf30": -0.77,
+   "perf60": 9.89,
    "currency": "USD",
    "name": "The Coca-Cola Company",
    "earnings": []
   },
   "KR": {
-   "price": 68.01,
-   "perf30": 1.8,
-   "perf60": 15.7,
+   "price": 69.81,
+   "perf30": 1.22,
+   "perf60": 18.76,
    "currency": "USD",
    "name": "The Kroger Co.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "BMO",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "MDLZ": {
-   "price": 66.57,
-   "perf30": 2.23,
-   "perf60": 13.81,
+   "price": 66.44,
+   "perf30": -1.39,
+   "perf60": 13.6,
    "currency": "USD",
    "name": "Mondelez International, Inc.",
    "earnings": []
   },
   "MKC": {
-   "price": 48.04,
-   "perf30": 0.33,
-   "perf60": 5.49,
+   "price": 49.23,
+   "perf30": -2.48,
+   "perf60": 8.1,
    "currency": "USD",
    "name": "McCormick & Company, Incorporated",
    "earnings": [
@@ -491,9 +470,9 @@ window.LIVE = {
    ]
   },
   "PEP": {
-   "price": 139.75,
-   "perf30": 1.81,
-   "perf60": 11.22,
+   "price": 137.87,
+   "perf30": -3.19,
+   "perf60": 9.73,
    "currency": "USD",
    "name": "PepsiCo, Inc.",
    "earnings": [
@@ -506,65 +485,65 @@ window.LIVE = {
    ]
   },
   "PG": {
-   "price": 174.88,
-   "perf30": 7.91,
-   "perf60": 19.83,
+   "price": 176.02,
+   "perf30": 5.2,
+   "perf60": 20.61,
    "currency": "USD",
    "name": "The Procter & Gamble Company",
    "earnings": []
   },
   "SYY": {
-   "price": 82.21,
-   "perf30": 10.92,
-   "perf60": 7.63,
+   "price": 83.09,
+   "perf30": 7.99,
+   "perf60": 8.79,
    "currency": "USD",
    "name": "Sysco Corporation",
    "earnings": []
   },
   "TGT": {
-   "price": 176.42,
-   "perf30": 14.26,
-   "perf60": 15.31,
+   "price": 176.85,
+   "perf30": 8.43,
+   "perf60": 15.6,
    "currency": "USD",
    "name": "Target Corporation",
    "earnings": []
   },
   "WMT": {
-   "price": 126.19,
-   "perf30": 1.07,
-   "perf60": 20.11,
+   "price": 126.64,
+   "perf30": -1.96,
+   "perf60": 20.53,
    "currency": "USD",
    "name": "Walmart Inc.",
    "earnings": []
   },
   "MNST": {
-   "price": 43.72,
-   "perf30": -7.34,
-   "perf60": 0.47,
+   "price": 44.8,
+   "perf30": -8.1,
+   "perf60": 2.96,
    "currency": "USD",
    "name": "Monster Beverage Corporation",
    "earnings": []
   },
   "KHC": {
-   "price": 25.33,
-   "perf30": 3.32,
-   "perf60": 16,
+   "price": 25.39,
+   "perf30": -0.2,
+   "perf60": 16.25,
    "currency": "USD",
    "name": "The Kraft Heinz Company",
    "earnings": []
   },
   "MO": {
-   "price": 77.09,
-   "perf30": 0.19,
-   "perf60": 13.57,
+   "price": 78.76,
+   "perf30": 0.96,
+   "perf60": 16.03,
    "currency": "USD",
    "name": "Altria Group, Inc.",
    "earnings": []
   },
   "BKR": {
-   "price": 49.4,
-   "perf30": -6.42,
-   "perf60": -13.91,
+   "price": 48.88,
+   "perf30": -1.98,
+   "perf60": -14.8,
    "currency": "USD",
    "name": "Baker Hughes Company",
    "earnings": [
@@ -577,33 +556,33 @@ window.LIVE = {
    ]
   },
   "COP": {
-   "price": 138.19,
-   "perf30": -4.3,
-   "perf60": 7.62,
+   "price": 137.32,
+   "perf30": 0.28,
+   "perf60": 6.95,
    "currency": "USD",
    "name": "ConocoPhillips",
    "earnings": []
   },
   "CVX": {
-   "price": 213.65,
-   "perf30": -5.16,
-   "perf60": 3.48,
+   "price": 212.06,
+   "perf30": -2.26,
+   "perf60": 2.71,
    "currency": "USD",
    "name": "Chevron Corporation",
    "earnings": []
   },
   "EOG": {
-   "price": 151.25,
-   "perf30": -2.53,
-   "perf60": 4.98,
+   "price": 149.51,
+   "perf30": 1.67,
+   "perf60": 3.77,
    "currency": "USD",
    "name": "EOG Resources, Inc.",
    "earnings": []
   },
   "HAL": {
-   "price": 31.63,
-   "perf30": -7.16,
-   "perf60": -3.51,
+   "price": 31.61,
+   "perf30": -4.2,
+   "perf60": -3.55,
    "currency": "USD",
    "name": "Halliburton Company",
    "earnings": [
@@ -616,9 +595,9 @@ window.LIVE = {
    ]
   },
   "KMI": {
-   "price": 33.22,
-   "perf30": 1.08,
-   "perf60": 5.78,
+   "price": 32.92,
+   "perf30": 4.43,
+   "perf60": 4.79,
    "currency": "USD",
    "name": "Kinder Morgan, Inc.",
    "earnings": [
@@ -631,9 +610,9 @@ window.LIVE = {
    ]
   },
   "SLB": {
-   "price": 49.09,
-   "perf30": -5.83,
-   "perf60": -2.37,
+   "price": 48.56,
+   "perf30": -5.82,
+   "perf60": -3.42,
    "currency": "USD",
    "name": "SLB N.V.",
    "earnings": [
@@ -646,89 +625,89 @@ window.LIVE = {
    ]
   },
   "WMB": {
-   "price": 74.26,
-   "perf30": 2.48,
-   "perf60": 4.88,
+   "price": 72.73,
+   "perf30": 7.18,
+   "perf60": 2.71,
    "currency": "USD",
    "name": "The Williams Companies, Inc.",
    "earnings": []
   },
   "XOM": {
-   "price": 162.45,
-   "perf30": -8.46,
-   "perf60": -0.95,
+   "price": 161.88,
+   "perf30": -4.37,
+   "perf60": -1.29,
    "currency": "USD",
    "name": "ExxonMobil Holdings Corporation",
    "earnings": []
   },
   "EPD": {
-   "price": 37.09,
-   "perf30": -1.09,
-   "perf60": 0.79,
+   "price": 36.81,
+   "perf30": 0.29,
+   "perf60": 0.04,
    "currency": "USD",
    "name": "Enterprise Products Partners L.P.",
    "earnings": []
   },
   "ET": {
-   "price": 19.39,
-   "perf30": -3.84,
-   "perf60": -6.44,
+   "price": 19.24,
+   "perf30": -1.13,
+   "perf60": -7.14,
    "currency": "USD",
    "name": "Energy Transfer LP",
    "earnings": []
   },
   "FANG": {
-   "price": 183.74,
-   "perf30": -4.47,
-   "perf60": -0.19,
+   "price": 181.68,
+   "perf30": -0.65,
+   "perf60": -1.3,
    "currency": "USD",
    "name": "Diamondback Energy, Inc.",
    "earnings": []
   },
   "PSX": {
-   "price": 252.92,
-   "perf30": -6.99,
-   "perf60": -6.23,
+   "price": 249.42,
+   "perf30": -3.93,
+   "perf60": -7.53,
    "currency": "USD",
    "name": "Phillips 66",
    "earnings": []
   },
   "VNOM": {
-   "price": 42.49,
-   "perf30": -3.79,
-   "perf60": 3.98,
+   "price": 42.45,
+   "perf30": 3.39,
+   "perf60": 3.87,
    "currency": "USD",
    "name": "Viper Energy, Inc.",
    "earnings": []
   },
   "CRDO": {
-   "price": 112.39,
-   "perf30": -25.52,
-   "perf60": -47.1,
+   "price": 104.65,
+   "perf30": -23.33,
+   "perf60": -50.75,
    "currency": "USD",
    "name": "Credo Technology Group Holding Ltd",
    "earnings": []
   },
   "AFL": {
-   "price": 122.47,
-   "perf30": -1.27,
-   "perf60": 8.98,
+   "price": 123.39,
+   "perf30": -1.52,
+   "perf60": 9.8,
    "currency": "USD",
    "name": "Aflac Incorporated",
    "earnings": []
   },
   "AON": {
-   "price": 332.62,
-   "perf30": 0.75,
-   "perf60": 22.26,
+   "price": 333.6,
+   "perf30": -3.21,
+   "perf60": 22.62,
    "currency": "USD",
    "name": "Aon plc",
    "earnings": []
   },
   "AXP": {
-   "price": 313.36,
-   "perf30": -3.73,
-   "perf60": 3.07,
+   "price": 310.04,
+   "perf30": -6.78,
+   "perf60": 1.98,
    "currency": "USD",
    "name": "American Express Company",
    "earnings": [
@@ -741,9 +720,9 @@ window.LIVE = {
    ]
   },
   "BLK": {
-   "price": 1153.97,
-   "perf30": -0.63,
-   "perf60": 8.21,
+   "price": 1145.72,
+   "perf30": -6.42,
+   "perf60": 7.43,
    "currency": "USD",
    "name": "BlackRock, Inc.",
    "earnings": [
@@ -756,24 +735,24 @@ window.LIVE = {
    ]
   },
   "BRK.B": {
-   "price": 574.23,
-   "perf30": 3.08,
-   "perf60": 13.88,
+   "price": 579.2,
+   "perf30": 0.02,
+   "perf60": 14.86,
    "currency": "USD",
    "name": "Berkshire Hathaway Inc.",
    "earnings": []
   },
   "BRO": {
-   "price": 75.29,
-   "perf30": 6.16,
-   "perf60": 23.57,
+   "price": 75.81,
+   "perf30": 2.59,
+   "perf60": 24.41,
    "currency": "USD",
    "name": "Brown & Brown, Inc.",
    "earnings": []
   },
   "BX": {
-   "price": 122.23,
-   "perf30": 3.42,
+   "price": 122.24,
+   "perf30": -2.65,
    "perf60": 9.48,
    "currency": "USD",
    "name": "Blackstone Inc.",
@@ -787,9 +766,9 @@ window.LIVE = {
    ]
   },
   "C": {
-   "price": 117.98,
-   "perf30": -3.85,
-   "perf60": -8.22,
+   "price": 116.35,
+   "perf30": -6.73,
+   "perf60": -9.49,
    "currency": "USD",
    "name": "Citigroup Inc.",
    "earnings": [
@@ -802,9 +781,9 @@ window.LIVE = {
    ]
   },
   "CB": {
-   "price": 371.98,
-   "perf30": 1.48,
-   "perf60": 12.55,
+   "price": 375.88,
+   "perf30": 0.46,
+   "perf60": 13.73,
    "currency": "USD",
    "name": "Chubb Limited",
    "earnings": [
@@ -818,7 +797,7 @@ window.LIVE = {
   },
   "CBSH": {
    "price": 48.53,
-   "perf30": -12.76,
+   "perf30": -13.59,
    "perf60": -11.99,
    "currency": "USD",
    "name": "Commerce Bancshares, Inc.",
@@ -832,17 +811,17 @@ window.LIVE = {
    ]
   },
   "CPAY": {
-   "price": 462.87,
-   "perf30": 13.84,
-   "perf60": 15.22,
+   "price": 466.47,
+   "perf30": 11.44,
+   "perf60": 16.12,
    "currency": "USD",
    "name": "Corpay, Inc.",
    "earnings": []
   },
   "GS": {
-   "price": 845.06,
-   "perf30": -5.69,
-   "perf60": -5.42,
+   "price": 823.54,
+   "perf30": -11.26,
+   "perf60": -7.83,
    "currency": "USD",
    "name": "The Goldman Sachs Group, Inc.",
    "earnings": [
@@ -855,33 +834,33 @@ window.LIVE = {
    ]
   },
   "HLI": {
-   "price": 137.89,
-   "perf30": -6.03,
-   "perf60": 8.66,
+   "price": 139.94,
+   "perf30": -9.17,
+   "perf60": 10.28,
    "currency": "USD",
    "name": "Houlihan Lokey, Inc.",
    "earnings": []
   },
   "ICE": {
-   "price": 177.12,
-   "perf30": 3.62,
-   "perf60": 16.41,
+   "price": 175.9,
+   "perf30": 0.56,
+   "perf60": 15.61,
    "currency": "USD",
    "name": "Intercontinental Exchange, Inc.",
    "earnings": []
   },
   "JKHY": {
-   "price": 171.96,
-   "perf30": 6.37,
-   "perf60": 18.49,
+   "price": 173.97,
+   "perf30": -2.9,
+   "perf60": 19.88,
    "currency": "USD",
    "name": "Jack Henry & Associates, Inc.",
    "earnings": []
   },
   "JPM": {
-   "price": 321.89,
-   "perf30": -4.76,
-   "perf60": -3.16,
+   "price": 318.92,
+   "perf30": -9.43,
+   "perf60": -4.05,
    "currency": "USD",
    "name": "JPMorgan Chase & Co.",
    "earnings": [
@@ -894,17 +873,17 @@ window.LIVE = {
    ]
   },
   "KKR": {
-   "price": 95.81,
-   "perf30": -0.19,
-   "perf60": 6.5,
+   "price": 95.3,
+   "perf30": -5.96,
+   "perf60": 5.94,
    "currency": "USD",
    "name": "KKR & Co. Inc.",
    "earnings": []
   },
   "KNSL": {
-   "price": 405.77,
-   "perf30": 5.79,
-   "perf60": 22.07,
+   "price": 410.39,
+   "perf30": 4.76,
+   "perf60": 23.46,
    "currency": "USD",
    "name": "Kinsale Capital Group, Inc.",
    "earnings": [
@@ -917,17 +896,17 @@ window.LIVE = {
    ]
   },
   "MA": {
-   "price": 663.18,
-   "perf30": 2.47,
-   "perf60": 17.46,
+   "price": 665.93,
+   "perf30": -1,
+   "perf60": 17.95,
    "currency": "USD",
    "name": "Mastercard Incorporated",
    "earnings": []
   },
   "MS": {
-   "price": 174.21,
-   "perf30": -6.38,
-   "perf60": -8.4,
+   "price": 170.75,
+   "perf30": -11.97,
+   "perf60": -10.22,
    "currency": "USD",
    "name": "Morgan Stanley",
    "earnings": [
@@ -940,17 +919,17 @@ window.LIVE = {
    ]
   },
   "PFG": {
-   "price": 108.61,
-   "perf30": -3.59,
-   "perf60": -2.18,
+   "price": 109.91,
+   "perf30": -6.31,
+   "perf60": -1.01,
    "currency": "USD",
    "name": "Principal Financial Group, Inc.",
    "earnings": []
   },
   "PNC": {
-   "price": 214.54,
-   "perf30": -6.48,
-   "perf60": -2.6,
+   "price": 212.93,
+   "perf30": -8.79,
+   "perf60": -3.33,
    "currency": "USD",
    "name": "The PNC Financial Services Group, Inc.",
    "earnings": [
@@ -963,9 +942,9 @@ window.LIVE = {
    ]
   },
   "SEIC": {
-   "price": 106.42,
-   "perf30": 0.91,
-   "perf60": 3.06,
+   "price": 108.01,
+   "perf30": -0.56,
+   "perf60": 4.6,
    "currency": "USD",
    "name": "SEI Investments Company",
    "earnings": [
@@ -978,25 +957,25 @@ window.LIVE = {
    ]
   },
   "SPGI": {
-   "price": 460.92,
-   "perf30": -1.1,
-   "perf60": 17.91,
+   "price": 468.34,
+   "perf30": -2.77,
+   "perf60": 19.8,
    "currency": "USD",
    "name": "S&P Global Inc.",
    "earnings": []
   },
   "V": {
-   "price": 428.64,
-   "perf30": 1.96,
-   "perf60": 15.94,
+   "price": 430.77,
+   "perf30": -1.33,
+   "perf60": 16.52,
    "currency": "USD",
    "name": "Visa Inc.",
    "earnings": []
   },
   "WRB": {
-   "price": 76.39,
-   "perf30": 1.7,
-   "perf60": 9.5,
+   "price": 76.88,
+   "perf30": 0.22,
+   "perf60": 10.19,
    "currency": "USD",
    "name": "W. R. Berkley Corporation",
    "earnings": [
@@ -1009,17 +988,17 @@ window.LIVE = {
    ]
   },
   "XYZ": {
-   "price": 77.31,
-   "perf30": 1.72,
-   "perf60": 1.41,
+   "price": 76.37,
+   "perf30": -12.85,
+   "perf60": 0.19,
    "currency": "USD",
    "name": "Block, Inc.",
    "earnings": []
   },
   "BAC": {
-   "price": 47.72,
-   "perf30": -3.9,
-   "perf60": -11.62,
+   "price": 46.65,
+   "perf30": -9.66,
+   "perf60": -13.62,
    "currency": "USD",
    "name": "Bank of America Corporation",
    "earnings": [
@@ -1032,9 +1011,9 @@ window.LIVE = {
    ]
   },
   "TFC": {
-   "price": 46.35,
-   "perf30": -6.18,
-   "perf60": 0.05,
+   "price": 45.98,
+   "perf30": -9.6,
+   "perf60": -0.75,
    "currency": "USD",
    "name": "Truist Financial Corporation",
    "earnings": [
@@ -1047,17 +1026,17 @@ window.LIVE = {
    ]
   },
   "HOOD": {
-   "price": 72.55,
-   "perf30": -15.32,
-   "perf60": -36.42,
+   "price": 70.11,
+   "perf30": -19.8,
+   "perf60": -38.56,
    "currency": "USD",
    "name": "Robinhood Markets, Inc.",
    "earnings": []
   },
   "SAN": {
-   "price": 11.62,
-   "perf30": 2.47,
-   "perf60": -16.4,
+   "price": 11.45,
+   "perf30": -5.1,
+   "perf60": -17.59,
    "currency": "USD",
    "name": "Banco Santander, S.A.",
    "earnings": [
@@ -1070,25 +1049,25 @@ window.LIVE = {
    ]
   },
   "BIP": {
-   "price": 46.06,
-   "perf30": 22.96,
-   "perf60": 27.34,
+   "price": 46.26,
+   "perf30": 21.19,
+   "perf60": 27.9,
    "currency": "USD",
    "name": "Brookfield Infrastructure Partners Inc.",
    "earnings": []
   },
   "ABBV": {
-   "price": 284.89,
-   "perf30": -0.39,
-   "perf60": 7.2,
+   "price": 287.74,
+   "perf30": -2.4,
+   "perf60": 8.27,
    "currency": "USD",
    "name": "AbbVie Inc.",
    "earnings": []
   },
   "ABT": {
-   "price": 102.6,
-   "perf30": -6.22,
-   "perf60": 2.5,
+   "price": 103.41,
+   "perf30": -10.48,
+   "perf60": 3.31,
    "currency": "USD",
    "name": "Abbott Laboratories",
    "earnings": [
@@ -1101,49 +1080,49 @@ window.LIVE = {
    ]
   },
   "AMGN": {
-   "price": 477.67,
-   "perf30": 3.56,
-   "perf60": 18.53,
+   "price": 484.74,
+   "perf30": 1.31,
+   "perf60": 20.29,
    "currency": "USD",
    "name": "Amgen Inc.",
    "earnings": []
   },
   "BDX": {
-   "price": 214.06,
-   "perf30": 8.02,
-   "perf60": 18.48,
+   "price": 217.15,
+   "perf30": 3.81,
+   "perf60": 20.19,
    "currency": "USD",
    "name": "Becton, Dickinson and Company",
    "earnings": []
   },
   "BSX": {
-   "price": 44.13,
-   "perf30": 1.45,
-   "perf60": 4.08,
+   "price": 44.69,
+   "perf30": -2.46,
+   "perf60": 5.41,
    "currency": "USD",
    "name": "Boston Scientific Corporation",
    "earnings": []
   },
   "COR": {
-   "price": 350.82,
-   "perf30": 3.03,
-   "perf60": 11.4,
+   "price": 356.63,
+   "perf30": 0.74,
+   "perf60": 13.24,
    "currency": "USD",
    "name": "Cencora, Inc.",
    "earnings": []
   },
   "CVS": {
-   "price": 84.89,
-   "perf30": -7.14,
-   "perf60": -2.44,
+   "price": 85.8,
+   "perf30": 7.3,
+   "perf60": -1.39,
    "currency": "USD",
    "name": "CVS Health Corporation",
    "earnings": []
   },
   "DHR": {
-   "price": 227.56,
-   "perf30": -1.11,
-   "perf60": 2.87,
+   "price": 230.84,
+   "perf30": -1.74,
+   "perf60": 4.35,
    "currency": "USD",
    "name": "Danaher Corporation",
    "earnings": [
@@ -1156,33 +1135,33 @@ window.LIVE = {
    ]
   },
   "DXCM": {
-   "price": 72.32,
-   "perf30": -12.84,
-   "perf60": -16.78,
+   "price": 72.49,
+   "perf30": -18.07,
+   "perf60": -16.58,
    "currency": "USD",
    "name": "DexCom, Inc.",
    "earnings": []
   },
   "GILD": {
-   "price": 172.1,
-   "perf30": 2.76,
-   "perf60": 18.99,
+   "price": 174.43,
+   "perf30": -0.03,
+   "perf60": 20.6,
    "currency": "USD",
    "name": "Gilead Sciences, Inc.",
    "earnings": []
   },
   "IDXX": {
-   "price": 704.58,
-   "perf30": 4.84,
-   "perf60": 33.68,
+   "price": 719.99,
+   "perf30": 3.07,
+   "perf60": 36.6,
    "currency": "USD",
    "name": "IDEXX Laboratories, Inc.",
    "earnings": []
   },
   "ISRG": {
-   "price": 415.19,
-   "perf30": -5.8,
-   "perf60": 2.14,
+   "price": 424.1,
+   "perf30": -12.03,
+   "perf60": 4.33,
    "currency": "USD",
    "name": "Intuitive Surgical, Inc.",
    "earnings": [
@@ -1195,9 +1174,9 @@ window.LIVE = {
    ]
   },
   "JNJ": {
-   "price": 263.98,
-   "perf30": -0.82,
-   "perf60": 4.37,
+   "price": 267.33,
+   "perf30": -3.26,
+   "perf60": 5.69,
    "currency": "USD",
    "name": "Johnson & Johnson",
    "earnings": [
@@ -1210,49 +1189,49 @@ window.LIVE = {
    ]
   },
   "LLY": {
-   "price": 1387.38,
-   "perf30": -1.56,
-   "perf60": 21.37,
+   "price": 1417.13,
+   "perf30": -0.06,
+   "perf60": 23.97,
    "currency": "USD",
    "name": "Eli Lilly and Company",
    "earnings": []
   },
   "MDT": {
-   "price": 92.88,
-   "perf30": -6.07,
-   "perf60": 5.58,
+   "price": 94.21,
+   "perf30": -10.24,
+   "perf60": 7.09,
    "currency": "USD",
    "name": "Medtronic plc",
    "earnings": []
   },
   "MRK": {
-   "price": 142.43,
-   "perf30": -1.55,
-   "perf60": 2.07,
+   "price": 144.8,
+   "perf30": -3.69,
+   "perf60": 3.77,
    "currency": "USD",
    "name": "Merck & Co., Inc.",
    "earnings": []
   },
   "PFE": {
-   "price": 28.18,
-   "perf30": -6.05,
-   "perf60": 2.83,
+   "price": 28.76,
+   "perf30": -6.58,
+   "perf60": 4.94,
    "currency": "USD",
    "name": "Pfizer Inc.",
    "earnings": []
   },
   "SYK": {
-   "price": 311.9,
-   "perf30": 0.43,
-   "perf60": 9.35,
+   "price": 314.5,
+   "perf30": -7.4,
+   "perf60": 10.27,
    "currency": "USD",
    "name": "Stryker Corporation",
    "earnings": []
   },
   "TMO": {
-   "price": 695.78,
-   "perf30": -0.37,
-   "perf60": 2.81,
+   "price": 701.98,
+   "perf30": -0.59,
+   "perf60": 3.73,
    "currency": "USD",
    "name": "Thermo Fisher Scientific Inc.",
    "earnings": [
@@ -1265,9 +1244,9 @@ window.LIVE = {
    ]
   },
   "UNH": {
-   "price": 361.79,
-   "perf30": -10.55,
-   "perf60": -4.44,
+   "price": 364.12,
+   "perf30": -11.06,
+   "perf60": -3.82,
    "currency": "USD",
    "name": "UnitedHealth Group Incorporated",
    "earnings": [
@@ -1280,57 +1259,57 @@ window.LIVE = {
    ]
   },
   "ZTS": {
-   "price": 78.53,
-   "perf30": -5.38,
-   "perf60": 9.96,
+   "price": 80.64,
+   "perf30": -9.6,
+   "perf60": 12.93,
    "currency": "USD",
    "name": "Zoetis Inc.",
    "earnings": []
   },
   "ADP": {
-   "price": 313.51,
-   "perf30": 5.91,
-   "perf60": 20.46,
+   "price": 318.84,
+   "perf30": 5.04,
+   "perf60": 22.51,
    "currency": "USD",
    "name": "Automatic Data Processing, Inc.",
    "earnings": []
   },
   "BA": {
-   "price": 172.65,
-   "perf30": -0.38,
-   "perf60": -10.42,
+   "price": 170.59,
+   "perf30": -3.62,
+   "perf60": -11.49,
    "currency": "USD",
    "name": "The Boeing Company",
    "earnings": []
   },
   "BR": {
-   "price": 178.76,
-   "perf30": -2.72,
-   "perf60": 12.37,
+   "price": 181.43,
+   "perf30": -4.15,
+   "perf60": 14.05,
    "currency": "USD",
    "name": "Broadridge Financial Solutions, Inc.",
    "earnings": []
   },
   "CAT": {
-   "price": 598.37,
-   "perf30": -4.1,
-   "perf60": -29.45,
+   "price": 592.15,
+   "perf30": 0.14,
+   "perf60": -30.18,
    "currency": "USD",
    "name": "Caterpillar Inc.",
    "earnings": []
   },
   "CMI": {
-   "price": 458.72,
-   "perf30": -8.38,
-   "perf60": -12.35,
+   "price": 446.36,
+   "perf30": -5.4,
+   "perf60": -14.72,
    "currency": "USD",
    "name": "Cummins Inc.",
    "earnings": []
   },
   "CTAS": {
-   "price": 219.21,
-   "perf30": -2.03,
-   "perf60": 12.18,
+   "price": 221.79,
+   "perf30": -3.16,
+   "perf60": 13.5,
    "currency": "USD",
    "name": "Cintas Corporation",
    "earnings": [
@@ -1349,33 +1328,33 @@ window.LIVE = {
    ]
   },
   "DE": {
-   "price": 664.04,
-   "perf30": -0.27,
-   "perf60": -2.66,
+   "price": 668.02,
+   "perf30": -1.25,
+   "perf60": -2.08,
    "currency": "USD",
    "name": "Deere & Company",
    "earnings": []
   },
   "EMR": {
-   "price": 170.93,
-   "perf30": 2.73,
-   "perf60": 5.3,
+   "price": 167.58,
+   "perf30": -1.68,
+   "perf60": 3.23,
    "currency": "USD",
    "name": "Emerson Electric Co.",
    "earnings": []
   },
   "ETN": {
-   "price": 358.11,
-   "perf30": -8.58,
-   "perf60": -17.22,
+   "price": 343.87,
+   "perf30": -2.61,
+   "perf60": -20.51,
    "currency": "USD",
    "name": "Eaton Corporation plc",
    "earnings": []
   },
   "FAST": {
-   "price": 53.79,
-   "perf30": 2.79,
-   "perf60": 6.12,
+   "price": 54.37,
+   "perf30": 2.17,
+   "perf60": 7.25,
    "currency": "USD",
    "name": "Fastenal Company",
    "earnings": [
@@ -1388,9 +1367,9 @@ window.LIVE = {
    ]
   },
   "FDX": {
-   "price": 322.46,
-   "perf30": 1.4,
-   "perf60": 11.53,
+   "price": 324.48,
+   "perf30": -1.49,
+   "perf60": 12.23,
    "currency": "USD",
    "name": "FedEx Corporation",
    "earnings": [
@@ -1403,9 +1382,9 @@ window.LIVE = {
    ]
   },
   "FIX": {
-   "price": 1258.74,
-   "perf30": -2.05,
-   "perf60": -26.52,
+   "price": 1186.01,
+   "perf30": 8.68,
+   "perf60": -30.77,
    "currency": "USD",
    "name": "Comfort Systems USA, Inc.",
    "earnings": [
@@ -1418,17 +1397,17 @@ window.LIVE = {
    ]
   },
   "GD": {
-   "price": 374.23,
-   "perf30": -0.07,
-   "perf60": 12.82,
+   "price": 377.39,
+   "perf30": 3.43,
+   "perf60": 13.77,
    "currency": "USD",
    "name": "General Dynamics Corporation",
    "earnings": []
   },
   "GE": {
-   "price": 338.98,
-   "perf30": 5.71,
-   "perf60": 10.65,
+   "price": 337.19,
+   "perf30": 2.35,
+   "perf60": 10.07,
    "currency": "USD",
    "name": "GE Aerospace",
    "earnings": [
@@ -1441,9 +1420,9 @@ window.LIVE = {
    ]
   },
   "GEV": {
-   "price": 852.59,
-   "perf30": -7.14,
-   "perf60": -13.88,
+   "price": 791.53,
+   "perf30": -4.96,
+   "perf60": -20.05,
    "currency": "USD",
    "name": "GE Vernova Inc.",
    "earnings": [
@@ -1456,41 +1435,41 @@ window.LIVE = {
    ]
   },
   "GWW": {
-   "price": 1446.41,
-   "perf30": 3.46,
-   "perf60": 12.4,
+   "price": 1477.53,
+   "perf30": -0.8,
+   "perf60": 14.82,
    "currency": "USD",
    "name": "W.W. Grainger, Inc.",
    "earnings": []
   },
   "HUBB": {
-   "price": 455.46,
-   "perf30": 1.38,
-   "perf60": -5.24,
+   "price": 445.4,
+   "perf30": 1.63,
+   "perf60": -7.33,
    "currency": "USD",
    "name": "Hubbell Incorporated",
    "earnings": []
   },
   "ITW": {
-   "price": 284.18,
-   "perf30": -0.86,
-   "perf60": 7.57,
+   "price": 288.92,
+   "perf30": -1.55,
+   "perf60": 9.36,
    "currency": "USD",
    "name": "Illinois Tool Works Inc.",
    "earnings": []
   },
   "LHX": {
-   "price": 269.04,
-   "perf30": -3.11,
-   "perf60": 13.58,
+   "price": 269.39,
+   "perf30": 3.72,
+   "perf60": 13.72,
    "currency": "USD",
    "name": "L3Harris Technologies, Inc.",
    "earnings": []
   },
   "LMT": {
-   "price": 620.39,
-   "perf30": -2.91,
-   "perf60": 22.45,
+   "price": 623.82,
+   "perf30": 4.84,
+   "perf60": 23.13,
    "currency": "USD",
    "name": "Lockheed Martin Corporation",
    "earnings": [
@@ -1503,17 +1482,17 @@ window.LIVE = {
    ]
   },
   "ODFL": {
-   "price": 185.66,
-   "perf30": 4.49,
-   "perf60": 3.51,
+   "price": 182.51,
+   "perf30": 1.74,
+   "perf60": 1.75,
    "currency": "USD",
    "name": "Old Dominion Freight Line, Inc.",
    "earnings": []
   },
   "PAYX": {
-   "price": 114.54,
-   "perf30": -0.96,
-   "perf60": 14.79,
+   "price": 115.96,
+   "perf30": -2.32,
+   "perf60": 16.21,
    "currency": "USD",
    "name": "Paychex, Inc.",
    "earnings": [
@@ -1532,33 +1511,33 @@ window.LIVE = {
    ]
   },
   "PCAR": {
-   "price": 112.75,
-   "perf30": 10.51,
-   "perf60": 3.1,
+   "price": 114.51,
+   "perf30": 7.87,
+   "perf60": 4.71,
    "currency": "USD",
    "name": "PACCAR Inc",
    "earnings": []
   },
   "PH": {
-   "price": 964.21,
-   "perf30": 2.03,
-   "perf60": -1.18,
+   "price": 947.81,
+   "perf30": 4.13,
+   "perf60": -2.86,
    "currency": "USD",
    "name": "Parker-Hannifin Corporation",
    "earnings": []
   },
   "RBC": {
-   "price": 527.47,
-   "perf30": 6.34,
-   "perf60": 2.9,
+   "price": 517.37,
+   "perf30": 8.45,
+   "perf60": 0.93,
    "currency": "USD",
    "name": "RBC Bearings Incorporated",
    "earnings": []
   },
   "ROL": {
-   "price": 37.79,
-   "perf30": 1.18,
-   "perf60": 27.28,
+   "price": 37.15,
+   "perf30": -3.2,
+   "perf60": 25.13,
    "currency": "USD",
    "name": "Rollins, Inc.",
    "earnings": [
@@ -1571,9 +1550,9 @@ window.LIVE = {
    ]
   },
   "RTX": {
-   "price": 205.45,
-   "perf30": 0.8,
-   "perf60": 11.46,
+   "price": 206.4,
+   "perf30": 4.02,
+   "perf60": 11.97,
    "currency": "USD",
    "name": "RTX Corporation",
    "earnings": [
@@ -1586,17 +1565,17 @@ window.LIVE = {
    ]
   },
   "TT": {
-   "price": 434.21,
-   "perf30": 4.02,
-   "perf60": -7.76,
+   "price": 422.83,
+   "perf30": 3.01,
+   "perf60": -10.18,
    "currency": "USD",
    "name": "Trane Technologies plc",
    "earnings": []
   },
   "UNP": {
-   "price": 303.55,
-   "perf30": 0.04,
-   "perf60": 9.56,
+   "price": 302.62,
+   "perf30": -1.92,
+   "perf60": 9.23,
    "currency": "USD",
    "name": "Union Pacific Corporation",
    "earnings": [
@@ -1609,49 +1588,49 @@ window.LIVE = {
    ]
   },
   "VRT": {
-   "price": 207.18,
-   "perf30": -12.2,
-   "perf60": -18.31,
+   "price": 191.44,
+   "perf30": -6.86,
+   "perf60": -24.52,
    "currency": "USD",
    "name": "Vertiv Holdings Co",
    "earnings": []
   },
   "WM": {
-   "price": 242.3,
-   "perf30": 3.25,
-   "perf60": 17.25,
+   "price": 243.2,
+   "perf30": 1.98,
+   "perf60": 17.68,
    "currency": "USD",
    "name": "Waste Management, Inc.",
    "earnings": []
   },
   "WSO": {
-   "price": 314.08,
-   "perf30": 0.77,
-   "perf60": 7.51,
+   "price": 310.96,
+   "perf30": -2.68,
+   "perf60": 6.44,
    "currency": "USD",
    "name": "Watsco, Inc.",
    "earnings": []
   },
   "WWD": {
-   "price": 371.38,
-   "perf30": 11.63,
-   "perf60": 11.54,
+   "price": 366.01,
+   "perf30": 12.15,
+   "perf60": 9.93,
    "currency": "USD",
    "name": "Woodward, Inc.",
    "earnings": []
   },
   "XYL": {
-   "price": 99.47,
-   "perf30": 3.32,
-   "perf60": -2.88,
+   "price": 100.79,
+   "perf30": -0.26,
+   "perf60": -1.59,
    "currency": "USD",
    "name": "Xylem Inc.",
    "earnings": []
   },
   "HON": {
-   "price": 237.22,
-   "perf30": 5.88,
-   "perf60": 10.78,
+   "price": 235.22,
+   "perf30": 2.95,
+   "perf60": 9.84,
    "currency": "USD",
    "name": "Honeywell International Inc.",
    "earnings": [
@@ -1664,97 +1643,97 @@ window.LIVE = {
    ]
   },
   "ROK": {
-   "price": 406.86,
-   "perf30": -8.85,
-   "perf60": -10.62,
+   "price": 402.27,
+   "perf30": -9.37,
+   "perf60": -11.62,
    "currency": "USD",
    "name": "Rockwell Automation, Inc.",
    "earnings": []
   },
   "AME": {
-   "price": 244.02,
-   "perf30": -1.83,
-   "perf60": -3.13,
+   "price": 240.32,
+   "perf30": 1.36,
+   "perf60": -4.6,
    "currency": "USD",
    "name": "AMETEK, Inc.",
    "earnings": []
   },
   "FLR": {
-   "price": 52.11,
-   "perf30": 8.59,
-   "perf60": 2.96,
+   "price": 52.07,
+   "perf30": 9.37,
+   "perf60": 2.88,
    "currency": "USD",
    "name": "Fluor Corporation",
    "earnings": []
   },
   "AGCO": {
-   "price": 105.32,
-   "perf30": -5.26,
-   "perf60": -9.35,
+   "price": 106.8,
+   "perf30": -5.23,
+   "perf60": -8.08,
    "currency": "USD",
    "name": "AGCO Corporation",
    "earnings": []
   },
   "SYM": {
-   "price": 40.99,
-   "perf30": 9.24,
-   "perf60": -4.4,
+   "price": 39.63,
+   "perf30": 5.67,
+   "perf60": -7.55,
    "currency": "USD",
    "name": "Symbotic Inc.",
    "earnings": []
   },
   "AAPL": {
-   "price": 345.93,
-   "perf30": 4.23,
-   "perf60": 3.92,
+   "price": 345.74,
+   "perf30": -1.08,
+   "perf60": 3.86,
    "currency": "USD",
    "name": "Apple Inc.",
    "earnings": []
   },
   "ADI": {
-   "price": 361.13,
-   "perf30": -13.97,
-   "perf60": -13.83,
+   "price": 357.45,
+   "perf30": -12.01,
+   "perf60": -14.71,
    "currency": "USD",
    "name": "Analog Devices, Inc.",
    "earnings": []
   },
   "AMAT": {
-   "price": 342.9,
-   "perf30": -10.22,
-   "perf60": -36.77,
+   "price": 327.05,
+   "perf30": -11.46,
+   "perf60": -39.69,
    "currency": "USD",
    "name": "Applied Materials, Inc.",
    "earnings": []
   },
   "AMD": {
-   "price": 482.01,
-   "perf30": -0.39,
-   "perf60": -23.7,
+   "price": 453.72,
+   "perf30": -7.17,
+   "perf60": -28.18,
    "currency": "USD",
    "name": "Advanced Micro Devices, Inc.",
    "earnings": []
   },
   "ANET": {
-   "price": 201.81,
-   "perf30": 18.77,
-   "perf60": -2.46,
+   "price": 194.51,
+   "perf30": 8.98,
+   "perf60": -5.99,
    "currency": "USD",
    "name": "Arista Networks, Inc.",
    "earnings": []
   },
   "APH": {
-   "price": 83.21,
-   "perf30": -1.17,
-   "perf60": -4.66,
+   "price": 79.84,
+   "perf30": 1.05,
+   "perf60": -8.51,
    "currency": "USD",
    "name": "Amphenol Corporation",
    "earnings": []
   },
   "AVGO": {
-   "price": 340.39,
-   "perf30": 2.49,
-   "perf60": -6.1,
+   "price": 317.77,
+   "perf30": -2.37,
+   "perf60": -12.34,
    "currency": "USD",
    "name": "Broadcom Inc.",
    "earnings": [
@@ -1767,64 +1746,57 @@ window.LIVE = {
    ]
   },
   "CDNS": {
-   "price": 306.09,
-   "perf30": -5.45,
-   "perf60": -13.41,
+   "price": 295.66,
+   "perf30": -10.28,
+   "perf60": -16.36,
    "currency": "USD",
    "name": "Cadence Design Systems, Inc.",
    "earnings": []
   },
   "CRM": {
-   "price": 181.35,
-   "perf30": -18.38,
-   "perf60": -21.08,
+   "price": 181.93,
+   "perf30": -19.89,
+   "perf60": -20.83,
    "currency": "USD",
    "name": "Salesforce, Inc.",
    "earnings": []
   },
   "CRWD": {
-   "price": 275.67,
-   "perf30": 12.66,
-   "perf60": 1.1,
+   "price": 267.3,
+   "perf30": 10.91,
+   "perf60": -1.97,
    "currency": "USD",
    "name": "CrowdStrike Holdings, Inc.",
    "earnings": []
   },
   "CSCO": {
-   "price": 110,
-   "perf30": 6.83,
-   "perf60": -2.5,
+   "price": 108.58,
+   "perf30": 4.8,
+   "perf60": -3.76,
    "currency": "USD",
    "name": "Cisco Systems, Inc.",
    "earnings": []
   },
   "GWRE": {
-   "price": 152.35,
-   "perf30": -5.4,
-   "perf60": -6.67,
+   "price": 138.44,
+   "perf30": -18.86,
+   "perf60": -15.19,
    "currency": "USD",
    "name": "Guidewire Software, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "HPE": {
-   "price": 47.83,
-   "perf30": -9.92,
-   "perf60": -30.03,
+   "price": 46.54,
+   "perf30": -7.09,
+   "perf60": -31.92,
    "currency": "USD",
    "name": "Hewlett Packard Enterprise Company",
    "earnings": []
   },
   "IBM": {
-   "price": 273.82,
-   "perf30": 9.51,
-   "perf60": 23.58,
+   "price": 274.77,
+   "perf30": 8.04,
+   "perf60": 24.01,
    "currency": "USD",
    "name": "International Business Machines Corporation",
    "earnings": [
@@ -1837,9 +1809,9 @@ window.LIVE = {
    ]
   },
   "JBL": {
-   "price": 259.25,
-   "perf30": -4.58,
-   "perf60": -13.85,
+   "price": 249.53,
+   "perf30": -3.49,
+   "perf60": -17.08,
    "currency": "USD",
    "name": "Jabil Inc.",
    "earnings": [
@@ -1851,64 +1823,64 @@ window.LIVE = {
     },
     {
      "date": "2026-12-16",
-     "time": null,
+     "time": "BMO",
      "estimated": false,
      "source": "Nasdaq"
     }
    ]
   },
   "KEYS": {
-   "price": 306.8,
-   "perf30": 0.55,
-   "perf60": -20.14,
+   "price": 292.84,
+   "perf30": 2.44,
+   "perf60": -23.77,
    "currency": "USD",
    "name": "Keysight Technologies, Inc.",
    "earnings": []
   },
   "KLAC": {
-   "price": 153.12,
-   "perf30": -1.97,
-   "perf60": -25.98,
+   "price": 147.6,
+   "perf30": -1.46,
+   "perf60": -28.64,
    "currency": "USD",
    "name": "KLA Corporation",
    "earnings": []
   },
   "LRCX": {
-   "price": 209.05,
-   "perf30": -9.39,
-   "perf60": -39.54,
+   "price": 200.2,
+   "perf30": -9.59,
+   "perf60": -42.11,
    "currency": "USD",
    "name": "Lam Research Corporation",
    "earnings": []
   },
   "MRVL": {
-   "price": 161,
-   "perf30": -6.38,
-   "perf60": -40.65,
+   "price": 154.68,
+   "perf30": -3.2,
+   "perf60": -42.98,
    "currency": "USD",
    "name": "Marvell Technology, Inc.",
    "earnings": []
   },
   "MSFT": {
-   "price": 468.17,
-   "perf30": -10.14,
-   "perf60": -10.86,
+   "price": 450.32,
+   "perf30": -18.98,
+   "perf60": -14.25,
    "currency": "USD",
    "name": "Microsoft Corporation",
    "earnings": []
   },
   "MSI": {
-   "price": 564.54,
-   "perf30": 14.98,
-   "perf60": 23.97,
+   "price": 569.72,
+   "perf30": 14.63,
+   "perf60": 25.11,
    "currency": "USD",
    "name": "Motorola Solutions, Inc.",
    "earnings": []
   },
   "MU": {
-   "price": 756.72,
-   "perf30": -11.51,
-   "perf60": -28.88,
+   "price": 737.15,
+   "perf30": -7.3,
+   "perf60": -30.72,
    "currency": "USD",
    "name": "Micron Technology, Inc.",
    "earnings": [
@@ -1927,9 +1899,9 @@ window.LIVE = {
    ]
   },
   "NOW": {
-   "price": 88.18,
-   "perf30": -19.22,
-   "perf60": -35.2,
+   "price": 85.58,
+   "perf30": -21.35,
+   "perf60": -37.11,
    "currency": "USD",
    "name": "ServiceNow, Inc.",
    "earnings": [
@@ -1942,25 +1914,25 @@ window.LIVE = {
    ]
   },
   "NVDA": {
-   "price": 149.84,
-   "perf30": -27.5,
-   "perf60": -37.28,
+   "price": 139.15,
+   "perf30": -30.47,
+   "perf60": -41.75,
    "currency": "USD",
    "name": "NVIDIA Corporation",
    "earnings": []
   },
   "OKTA": {
-   "price": 236.59,
-   "perf30": 24.73,
-   "perf60": 8.38,
+   "price": 228.88,
+   "perf30": 19.8,
+   "perf60": 4.85,
    "currency": "USD",
    "name": "Okta, Inc.",
    "earnings": []
   },
   "ORCL": {
-   "price": 109.13,
-   "perf30": -13.52,
-   "perf60": -23.41,
+   "price": 98.28,
+   "perf30": -20.57,
+   "perf60": -31.02,
    "currency": "USD",
    "name": "Oracle Corporation",
    "earnings": [
@@ -1973,33 +1945,33 @@ window.LIVE = {
    ]
   },
   "PANW": {
-   "price": 471.05,
-   "perf30": 34.51,
-   "perf60": 15.8,
+   "price": 466.15,
+   "perf30": 33.94,
+   "perf60": 14.6,
    "currency": "USD",
    "name": "Palo Alto Networks, Inc.",
    "earnings": []
   },
   "Q": {
-   "price": 121.33,
-   "perf30": 2.05,
-   "perf60": -7.75,
+   "price": 115.88,
+   "perf30": -2.45,
+   "perf60": -11.9,
    "currency": "USD",
    "name": "Qnity Electronics, Inc.",
    "earnings": []
   },
   "QCOM": {
-   "price": 165.88,
-   "perf30": 0.88,
-   "perf60": -8.25,
+   "price": 166.05,
+   "perf30": -4.12,
+   "perf60": -8.15,
    "currency": "USD",
    "name": "QUALCOMM Incorporated",
    "earnings": []
   },
   "ROP": {
-   "price": 483.99,
-   "perf30": 2.2,
-   "perf60": 33.19,
+   "price": 493.27,
+   "perf30": 0.21,
+   "perf60": 35.74,
    "currency": "USD",
    "name": "Roper Technologies, Inc.",
    "earnings": [
@@ -2012,9 +1984,9 @@ window.LIVE = {
    ]
   },
   "SNPS": {
-   "price": 425.95,
-   "perf30": -7.98,
-   "perf60": -12.8,
+   "price": 412.37,
+   "perf30": -10.93,
+   "perf60": -15.58,
    "currency": "USD",
    "name": "Synopsys, Inc.",
    "earnings": [
@@ -2027,9 +1999,9 @@ window.LIVE = {
    ]
   },
   "TXN": {
-   "price": 291.97,
-   "perf30": -6.57,
-   "perf60": -0.99,
+   "price": 286.21,
+   "perf30": -8.11,
+   "perf60": -2.95,
    "currency": "USD",
    "name": "Texas Instruments Incorporated",
    "earnings": [
@@ -2042,41 +2014,41 @@ window.LIVE = {
    ]
   },
   "TYL": {
-   "price": 419.37,
-   "perf30": 3.74,
-   "perf60": 27.73,
+   "price": 427.76,
+   "perf30": 1.08,
+   "perf60": 30.29,
    "currency": "USD",
    "name": "Tyler Technologies, Inc.",
    "earnings": []
   },
   "WDC": {
-   "price": 333.74,
-   "perf30": -3.92,
-   "perf60": -24.43,
+   "price": 321.03,
+   "perf30": -0.86,
+   "perf60": -27.31,
    "currency": "USD",
    "name": "Western Digital Corporation",
    "earnings": []
   },
   "AAOI": {
-   "price": 44.1,
-   "perf30": -31.06,
-   "perf60": -63.72,
+   "price": 40.24,
+   "perf30": -32.11,
+   "perf60": -66.9,
    "currency": "USD",
    "name": "Applied Optoelectronics, Inc.",
    "earnings": []
   },
   "ACLS": {
-   "price": 110.46,
-   "perf30": 13.43,
-   "perf60": -22.38,
+   "price": 106.64,
+   "perf30": 15.74,
+   "perf60": -25.06,
    "currency": "USD",
    "name": "Axcelis Technologies, Inc.",
    "earnings": []
   },
   "ACN": {
-   "price": 247.24,
-   "perf30": -2.87,
-   "perf60": 26.76,
+   "price": 258.12,
+   "perf30": -2.33,
+   "perf60": 32.34,
    "currency": "USD",
    "name": "Accenture plc",
    "earnings": [
@@ -2095,9 +2067,9 @@ window.LIVE = {
    ]
   },
   "ADBE": {
-   "price": 218.27,
-   "perf30": -11.32,
-   "perf60": -8.59,
+   "price": 219.39,
+   "perf30": -11.71,
+   "perf60": -8.13,
    "currency": "USD",
    "name": "Adobe Inc.",
    "earnings": [
@@ -2110,73 +2082,73 @@ window.LIVE = {
    ]
   },
   "ADSK": {
-   "price": 239.3,
-   "perf30": -5.16,
-   "perf60": 8.01,
+   "price": 242.79,
+   "perf30": -10.11,
+   "perf60": 9.58,
    "currency": "USD",
    "name": "Autodesk, Inc.",
    "earnings": []
   },
   "AEIS": {
-   "price": 237.02,
-   "perf30": -0.45,
-   "perf60": -20.27,
+   "price": 224.33,
+   "perf30": 6.04,
+   "perf60": -24.54,
    "currency": "USD",
    "name": "Advanced Energy Industries, Inc.",
    "earnings": []
   },
   "ALAB": {
-   "price": 213.9,
-   "perf30": -8.44,
-   "perf60": -40.97,
+   "price": 205.24,
+   "perf30": -8.08,
+   "perf60": -43.36,
    "currency": "USD",
    "name": "Astera Labs, Inc.",
    "earnings": []
   },
   "ALGM": {
-   "price": 33.38,
-   "perf30": -0.82,
-   "perf60": -13.2,
+   "price": 30.96,
+   "perf30": -0.93,
+   "perf60": -19.5,
    "currency": "USD",
    "name": "Allegro MicroSystems, Inc.",
    "earnings": []
   },
   "AMBQ": {
-   "price": 47.39,
-   "perf30": 6.07,
-   "perf60": -28.11,
+   "price": 45.74,
+   "perf30": 10.11,
+   "perf60": -30.61,
    "currency": "USD",
    "name": "Ambiq Micro, Inc.",
    "earnings": []
   },
   "AMKR": {
-   "price": 36.06,
-   "perf30": -4.16,
-   "perf60": -34,
+   "price": 33.86,
+   "perf30": -5.05,
+   "perf60": -38.02,
    "currency": "USD",
    "name": "Amkor Technology, Inc.",
    "earnings": []
   },
   "APLD": {
-   "price": 16.13,
-   "perf30": -9.46,
-   "perf60": -34.72,
+   "price": 14.9,
+   "perf30": -10.33,
+   "perf60": -39.7,
    "currency": "USD",
    "name": "Applied Digital Corporation",
    "earnings": []
   },
   "ARM": {
-   "price": 178.24,
-   "perf30": -11.98,
-   "perf60": -41.16,
+   "price": 163.17,
+   "perf30": -14.93,
+   "perf60": -46.13,
    "currency": "USD",
    "name": "Arm Holdings plc",
    "earnings": []
   },
   "ASML": {
-   "price": 1361.95,
-   "perf30": -12.25,
-   "perf60": -26.77,
+   "price": 1336.53,
+   "perf30": -10.68,
+   "perf60": -28.14,
    "currency": "USD",
    "name": "ASML Holding N.V.",
    "earnings": [
@@ -2189,33 +2161,33 @@ window.LIVE = {
    ]
   },
   "ASX": {
-   "price": 35.5,
-   "perf30": -9.1,
-   "perf60": -25.31,
+   "price": 34.65,
+   "perf30": -7.62,
+   "perf60": -27.1,
    "currency": "USD",
    "name": "ASE Technology Holding Co., Ltd.",
    "earnings": []
   },
   "CAMT": {
-   "price": 103.5,
-   "perf30": -7.9,
-   "perf60": -36.13,
+   "price": 99.8,
+   "perf30": -1.64,
+   "perf60": -38.41,
    "currency": "USD",
    "name": "Camtek Ltd.",
    "earnings": []
   },
   "CHKP": {
-   "price": 173.57,
-   "perf30": 21.99,
-   "perf60": 33.95,
+   "price": 181.84,
+   "perf30": 23.36,
+   "perf60": 40.33,
    "currency": "USD",
    "name": "Check Point Software Technologies Ltd.",
    "earnings": []
   },
   "CIEN": {
-   "price": 296.97,
-   "perf30": -1.04,
-   "perf60": -23.79,
+   "price": 282.73,
+   "perf30": 3.85,
+   "perf60": -27.45,
    "currency": "USD",
    "name": "Ciena Corporation",
    "earnings": [
@@ -2228,144 +2200,137 @@ window.LIVE = {
    ]
   },
   "CLBT": {
-   "price": 11.86,
-   "perf30": -3.14,
-   "perf60": 5.94,
+   "price": 11.85,
+   "perf30": -4.63,
+   "perf60": 5.85,
    "currency": "USD",
    "name": "Cellebrite DI Ltd.",
    "earnings": []
   },
   "CLS": {
-   "price": 233.01,
-   "perf30": -10.36,
-   "perf60": -39.11,
+   "price": 208.65,
+   "perf30": -11.74,
+   "perf60": -45.48,
    "currency": "USD",
    "name": "Celestica Inc.",
    "earnings": []
   },
   "COHR": {
-   "price": 271.3,
-   "perf30": 30.75,
-   "perf60": -18.68,
+   "price": 250.91,
+   "perf30": 28.61,
+   "perf60": -24.8,
    "currency": "USD",
    "name": "Coherent Corp.",
    "earnings": []
   },
   "COHU": {
-   "price": 46.85,
-   "perf30": -6.35,
-   "perf60": -36.45,
+   "price": 44.81,
+   "perf30": 1.89,
+   "perf60": -39.22,
    "currency": "USD",
    "name": "Cohu, Inc.",
    "earnings": []
   },
   "DDOG": {
-   "price": 195.92,
-   "perf30": -11.16,
-   "perf60": -29.12,
+   "price": 184.52,
+   "perf30": -2.23,
+   "perf60": -33.25,
    "currency": "USD",
    "name": "Datadog, Inc.",
    "earnings": []
   },
   "DELL": {
-   "price": 379.18,
-   "perf30": -7.15,
-   "perf60": -31.34,
+   "price": 361.23,
+   "perf30": -2.99,
+   "perf60": -34.59,
    "currency": "USD",
    "name": "Dell Technologies Inc.",
    "earnings": []
   },
   "DOCU": {
-   "price": 76.46,
-   "perf30": -4.85,
-   "perf60": 9.18,
+   "price": 88.11,
+   "perf30": 9.45,
+   "perf60": 25.82,
    "currency": "USD",
    "name": "DocuSign, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "DT": {
-   "price": 50.63,
-   "perf30": 7.64,
-   "perf60": -15.92,
+   "price": 49.74,
+   "perf30": 6.32,
+   "perf60": -17.4,
    "currency": "USD",
    "name": "Dynatrace, Inc.",
    "earnings": []
   },
   "FN": {
-   "price": 363.41,
-   "perf30": 0.02,
-   "perf60": -19.93,
+   "price": 330.14,
+   "perf30": -3.37,
+   "perf60": -27.26,
    "currency": "USD",
    "name": "Fabrinet",
    "earnings": []
   },
   "FORM": {
-   "price": 85.77,
-   "perf30": -11.39,
-   "perf60": -42.04,
+   "price": 81.1,
+   "perf30": -4.86,
+   "perf60": -45.2,
    "currency": "USD",
    "name": "FormFactor, Inc.",
    "earnings": []
   },
   "FOUR": {
-   "price": 43.21,
-   "perf30": 4.15,
-   "perf60": 15.07,
+   "price": 43.8,
+   "perf30": -2.28,
+   "perf60": 16.64,
    "currency": "USD",
    "name": "Shift4 Payments, Inc.",
    "earnings": []
   },
   "FTNT": {
-   "price": 166.46,
-   "perf30": 29.94,
-   "perf60": -9.59,
+   "price": 176.98,
+   "perf30": 36.78,
+   "perf60": -3.89,
    "currency": "USD",
    "name": "Fortinet, Inc.",
    "earnings": []
   },
   "GFS": {
-   "price": 40.95,
-   "perf30": -4.52,
-   "perf60": -15.67,
+   "price": 39.14,
+   "perf30": -2.97,
+   "perf60": -19.4,
    "currency": "USD",
    "name": "GLOBALFOUNDRIES Inc.",
    "earnings": []
   },
   "GLW": {
-   "price": 121.02,
-   "perf30": -4.06,
-   "perf60": -24.06,
+   "price": 113.54,
+   "perf30": -4.4,
+   "perf60": -28.76,
    "currency": "USD",
    "name": "Corning Incorporated",
    "earnings": []
   },
   "GTLB": {
-   "price": 54.33,
-   "perf30": 3.74,
-   "perf60": 5.5,
+   "price": 54.49,
+   "perf30": 4.05,
+   "perf60": 5.81,
    "currency": "USD",
    "name": "GitLab Inc.",
    "earnings": []
   },
   "HUBS": {
-   "price": 190.58,
-   "perf30": -15.74,
-   "perf60": -13.61,
+   "price": 190.6,
+   "perf30": -12.02,
+   "perf60": -13.6,
    "currency": "USD",
    "name": "HubSpot, Inc.",
    "earnings": []
   },
   "INTC": {
-   "price": 61.86,
-   "perf30": 2.16,
-   "perf60": -46.76,
+   "price": 60.05,
+   "perf30": 3.05,
+   "perf60": -48.32,
    "currency": "USD",
    "name": "Intel Corporation",
    "earnings": [
@@ -2378,168 +2343,161 @@ window.LIVE = {
    ]
   },
   "INTU": {
-   "price": 272.28,
-   "perf30": -21.01,
-   "perf60": -4.36,
+   "price": 278.38,
+   "perf30": -21.95,
+   "perf60": -2.21,
    "currency": "USD",
    "name": "Intuit Inc.",
    "earnings": []
   },
   "IONQ": {
-   "price": 34.99,
-   "perf30": 16.67,
-   "perf60": -18.57,
+   "price": 34.78,
+   "perf30": 17.76,
+   "perf60": -19.05,
    "currency": "USD",
    "name": "IonQ, Inc.",
    "earnings": []
   },
   "KLIC": {
-   "price": 64.95,
-   "perf30": -10.34,
-   "perf60": -34.21,
+   "price": 61.39,
+   "perf30": -10.3,
+   "perf60": -37.82,
    "currency": "USD",
    "name": "Kulicke and Soffa Industries, Inc.",
    "earnings": []
   },
   "LITE": {
-   "price": 617.95,
-   "perf30": -9.15,
-   "perf60": -43.39,
+   "price": 588.38,
+   "perf30": -6.12,
+   "perf60": -46.1,
    "currency": "USD",
    "name": "Lumentum Holdings Inc.",
    "earnings": []
   },
   "LOGI": {
-   "price": 98.94,
-   "perf30": 6.56,
-   "perf60": -2.41,
+   "price": 98.83,
+   "perf30": -1.28,
+   "perf60": -2.51,
    "currency": "USD",
    "name": "Logitech International S.A.",
    "earnings": []
   },
   "MCHP": {
-   "price": 65.85,
-   "perf30": -15.47,
-   "perf60": -19.19,
+   "price": 63.61,
+   "perf30": -15.57,
+   "perf60": -21.94,
    "currency": "USD",
    "name": "Microchip Technology Incorporated",
    "earnings": []
   },
   "MDB": {
-   "price": 262.58,
-   "perf30": -21.7,
-   "perf60": -26.9,
+   "price": 259.45,
+   "perf30": -20.99,
+   "perf60": -27.78,
    "currency": "USD",
    "name": "MongoDB, Inc.",
    "earnings": []
   },
   "MKSI": {
-   "price": 223.15,
-   "perf30": 8.76,
-   "perf60": -20.45,
+   "price": 211.71,
+   "perf30": 8.6,
+   "perf60": -24.52,
    "currency": "USD",
    "name": "MKS Inc.",
    "earnings": []
   },
   "MPWR": {
-   "price": 1435.79,
-   "perf30": 8.09,
-   "perf60": -2.98,
+   "price": 1365.05,
+   "perf30": 8.24,
+   "perf60": -7.76,
    "currency": "USD",
    "name": "Monolithic Power Systems, Inc.",
    "earnings": []
   },
   "MSTR": {
-   "price": 70.26,
-   "perf30": -48.2,
-   "perf60": -57.27,
+   "price": 64.66,
+   "perf30": -54.64,
+   "perf60": -60.68,
    "currency": "USD",
    "name": "Strategy Inc",
    "earnings": []
   },
   "MTSI": {
-   "price": 245.91,
-   "perf30": 4.43,
-   "perf60": -25.09,
+   "price": 231.31,
+   "perf30": -0.78,
+   "perf60": -29.54,
    "currency": "USD",
    "name": "MACOM Technology Solutions Holdings, Inc.",
    "earnings": []
   },
   "NBIS": {
-   "price": 114.55,
-   "perf30": -24.46,
-   "perf60": -50.75,
+   "price": 103.6,
+   "perf30": -26.8,
+   "perf60": -55.46,
    "currency": "USD",
    "name": "Nebius Group N.V.",
    "earnings": []
   },
   "NET": {
-   "price": 381.45,
-   "perf30": 39.41,
-   "perf60": 6.11,
+   "price": 374.92,
+   "perf30": 40.64,
+   "perf60": 4.29,
    "currency": "USD",
    "name": "Cloudflare, Inc.",
    "earnings": []
   },
   "NTNX": {
-   "price": 47.88,
-   "perf30": -25.97,
-   "perf60": -34.77,
+   "price": 47.26,
+   "perf30": -25.81,
+   "perf60": -35.62,
    "currency": "USD",
    "name": "Nutanix, Inc.",
    "earnings": []
   },
   "NVMI": {
-   "price": 343.4,
-   "perf30": 13.44,
-   "perf60": -12.59,
+   "price": 329.15,
+   "perf30": 11.44,
+   "perf60": -16.22,
    "currency": "USD",
    "name": "Nova Ltd.",
    "earnings": []
   },
   "NXPI": {
-   "price": 282.29,
-   "perf30": 7.42,
-   "perf60": 16.66,
+   "price": 275.35,
+   "perf30": 3.9,
+   "perf60": 13.8,
    "currency": "USD",
    "name": "NXP Semiconductors N.V.",
    "earnings": []
   },
   "ON": {
-   "price": 71.06,
-   "perf30": -2.12,
-   "perf60": -17.3,
+   "price": 68.29,
+   "perf30": -4.15,
+   "perf60": -20.53,
    "currency": "USD",
    "name": "ON Semiconductor Corporation",
    "earnings": []
   },
   "ONTO": {
-   "price": 203.31,
-   "perf30": 0.45,
-   "perf60": -37.52,
+   "price": 192.05,
+   "perf30": 3.91,
+   "perf60": -40.98,
    "currency": "USD",
    "name": "Onto Innovation Inc.",
    "earnings": []
   },
   "PATH": {
-   "price": 11.53,
-   "perf30": -12.19,
-   "perf60": -12.39,
+   "price": 10.43,
+   "perf30": -22.83,
+   "perf60": -20.78,
    "currency": "USD",
    "name": "UiPath, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "PEGA": {
-   "price": 29.39,
-   "perf30": -14.44,
-   "perf60": -14.89,
+   "price": 29.38,
+   "perf30": -14.51,
+   "perf60": -14.93,
    "currency": "USD",
    "name": "Pegasystems Inc.",
    "earnings": [
@@ -2552,25 +2510,25 @@ window.LIVE = {
    ]
   },
   "PI": {
-   "price": 193.82,
-   "perf30": 5.07,
-   "perf60": 4.66,
+   "price": 187.27,
+   "perf30": 3.87,
+   "perf60": 1.12,
    "currency": "USD",
    "name": "Impinj, Inc.",
    "earnings": []
   },
   "PLTR": {
-   "price": 182.92,
-   "perf30": 4.29,
-   "perf60": -3.42,
+   "price": 179.67,
+   "perf30": 4.64,
+   "perf60": -5.14,
    "currency": "USD",
    "name": "Palantir Technologies Inc.",
    "earnings": []
   },
   "QBTS": {
-   "price": 10.69,
-   "perf30": 3.04,
-   "perf60": -31.68,
+   "price": 10.59,
+   "perf30": 2,
+   "perf60": -32.3,
    "currency": "USD",
    "name": "D-Wave Quantum Inc.",
    "earnings": []
@@ -2584,56 +2542,49 @@ window.LIVE = {
    "earnings": []
   },
   "QUBT": {
-   "price": 6.31,
-   "perf30": -1.87,
-   "perf60": -20.54,
+   "price": 6.03,
+   "perf30": -6.22,
+   "perf60": -24.06,
    "currency": "USD",
    "name": "Quantum Computing Inc.",
    "earnings": []
   },
   "RBRK": {
-   "price": 119.82,
-   "perf30": 2.84,
-   "perf60": -2.33,
+   "price": 121.68,
+   "perf30": 2.26,
+   "perf60": -0.81,
    "currency": "USD",
    "name": "Rubrik, Inc.",
    "earnings": []
   },
   "RGTI": {
-   "price": 12.02,
-   "perf30": 8.39,
-   "perf60": -20.69,
+   "price": 11.85,
+   "perf30": 5.66,
+   "perf60": -21.82,
    "currency": "USD",
    "name": "Rigetti Computing, Inc.",
    "earnings": []
   },
   "RXT": {
-   "price": 2.15,
-   "perf30": -19.74,
-   "perf60": -44.74,
+   "price": 1.81,
+   "perf30": -35.59,
+   "perf60": -53.59,
    "currency": "USD",
    "name": "Rackspace Technology, Inc.",
    "earnings": []
   },
   "S": {
-   "price": 26.98,
-   "perf30": 16.72,
-   "perf60": 6.08,
+   "price": 32.19,
+   "perf30": 37.02,
+   "perf60": 26.56,
    "currency": "USD",
    "name": "SentinelOne, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-03",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "SAIL": {
-   "price": 26.94,
-   "perf30": 41.89,
-   "perf60": 32.8,
+   "price": 26.62,
+   "perf30": 34.99,
+   "perf60": 31.2,
    "currency": "USD",
    "name": "SailPoint, Inc.",
    "earnings": [
@@ -2646,17 +2597,17 @@ window.LIVE = {
    ]
   },
   "SANM": {
-   "price": 166.68,
-   "perf30": 1.33,
-   "perf60": -25.95,
+   "price": 157.55,
+   "perf30": 9.59,
+   "perf60": -30,
    "currency": "USD",
    "name": "Sanmina Corporation",
    "earnings": []
   },
   "SAP": {
-   "price": 202.65,
-   "perf30": -12.01,
-   "perf60": -2.45,
+   "price": 204.59,
+   "perf30": -14.77,
+   "perf60": -1.52,
    "currency": "USD",
    "name": "SAP SE",
    "earnings": [
@@ -2669,49 +2620,49 @@ window.LIVE = {
    ]
   },
   "SMCI": {
-   "price": 25.91,
-   "perf30": -17.46,
-   "perf60": -40.01,
+   "price": 24.85,
+   "perf30": -16.03,
+   "perf60": -42.45,
    "currency": "USD",
    "name": "Super Micro Computer, Inc.",
    "earnings": []
   },
   "SNOW": {
-   "price": 292.82,
-   "perf30": -0.75,
-   "perf60": -13.62,
+   "price": 293.58,
+   "perf30": 1.03,
+   "perf60": -13.4,
    "currency": "USD",
    "name": "Snowflake Inc.",
    "earnings": []
   },
   "SOUN": {
-   "price": 3.21,
-   "perf30": -22.16,
-   "perf60": -45.46,
+   "price": 3.08,
+   "perf30": -28.82,
+   "perf60": -47.7,
    "currency": "USD",
    "name": "SoundHound AI, Inc.",
    "earnings": []
   },
   "SWKS": {
-   "price": 81.01,
-   "perf30": -5.13,
-   "perf60": -3.45,
+   "price": 82.65,
+   "perf30": -0.32,
+   "perf60": -1.5,
    "currency": "USD",
    "name": "Skyworks Solutions, Inc.",
    "earnings": []
   },
   "SYNA": {
-   "price": 116.21,
-   "perf30": -1.03,
-   "perf60": -2.94,
+   "price": 115.82,
+   "perf30": -1.42,
+   "perf60": -3.27,
    "currency": "USD",
    "name": "Synaptics Incorporated",
    "earnings": []
   },
   "TEL": {
-   "price": 218.73,
-   "perf30": -0.47,
-   "perf60": -0.09,
+   "price": 217.47,
+   "perf30": -1.25,
+   "perf60": -0.67,
    "currency": "USD",
    "name": "TE Connectivity plc",
    "earnings": [
@@ -2724,25 +2675,25 @@ window.LIVE = {
    ]
   },
   "TER": {
-   "price": 254.05,
-   "perf30": -5.68,
-   "perf60": -42.85,
+   "price": 241.17,
+   "perf30": -3.91,
+   "perf60": -45.75,
    "currency": "USD",
    "name": "Teradyne, Inc.",
    "earnings": []
   },
   "TRMB": {
-   "price": 54.74,
-   "perf30": -16.57,
-   "perf60": -6.92,
+   "price": 54.58,
+   "perf30": 0.61,
+   "perf60": -7.19,
    "currency": "USD",
    "name": "Trimble Inc.",
    "earnings": []
   },
   "TSM": {
-   "price": 374.98,
-   "perf30": -7.37,
-   "perf60": -22.81,
+   "price": 360.42,
+   "perf30": -8.93,
+   "perf60": -25.81,
    "currency": "USD",
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "earnings": [
@@ -2755,129 +2706,129 @@ window.LIVE = {
    ]
   },
   "TTMI": {
-   "price": 74.59,
-   "perf30": -8.62,
-   "perf60": -43.98,
+   "price": 66.4,
+   "perf30": -9.51,
+   "perf60": -50.13,
    "currency": "USD",
    "name": "TTM Technologies, Inc.",
    "earnings": []
   },
   "TWLO": {
-   "price": 194.85,
-   "perf30": -8.85,
-   "perf60": -35.24,
+   "price": 189.47,
+   "perf30": -11.26,
+   "perf60": -37.03,
    "currency": "USD",
    "name": "Twilio Inc.",
    "earnings": []
   },
   "U": {
-   "price": 50.83,
-   "perf30": 25.57,
-   "perf60": 11.27,
+   "price": 50.26,
+   "perf30": 18.37,
+   "perf60": 10.03,
    "currency": "USD",
    "name": "Unity Software Inc.",
    "earnings": []
   },
   "VNET": {
-   "price": 2.35,
-   "perf30": -21.14,
-   "perf60": -56.88,
+   "price": 2.19,
+   "perf30": -37.64,
+   "perf60": -59.72,
    "currency": "USD",
    "name": "VNET Group, Inc.",
    "earnings": []
   },
   "WDAY": {
-   "price": 170.61,
-   "perf30": -13.81,
-   "perf60": -9.71,
+   "price": 173.32,
+   "perf30": -14.13,
+   "perf60": -8.28,
    "currency": "USD",
    "name": "Workday, Inc.",
    "earnings": []
   },
   "WOLF": {
-   "price": 22.07,
-   "perf30": -1.58,
-   "perf60": -34.19,
+   "price": 21.29,
+   "perf30": -6.58,
+   "perf60": -36.5,
    "currency": "USD",
    "name": "Wolfspeed, Inc.",
    "earnings": []
   },
   "ZM": {
-   "price": 90.88,
-   "perf30": -1.05,
-   "perf60": -2.93,
+   "price": 90.62,
+   "perf30": -1.33,
+   "perf60": -3.2,
    "currency": "USD",
    "name": "Zoom Communications, Inc.",
    "earnings": []
   },
   "ZS": {
-   "price": 306.45,
-   "perf30": 36.15,
-   "perf60": 51.86,
+   "price": 296.87,
+   "perf30": 32.27,
+   "perf60": 47.11,
    "currency": "USD",
    "name": "Zscaler, Inc.",
    "earnings": []
   },
   "CRWV": {
-   "price": 55.14,
-   "perf30": 2.61,
-   "perf60": -36.9,
+   "price": 48.53,
+   "perf30": 0.23,
+   "perf60": -44.47,
    "currency": "USD",
    "name": "CoreWeave, Inc.",
    "earnings": []
   },
   "HUT": {
-   "price": 65.17,
-   "perf30": 2.23,
-   "perf60": -27,
+   "price": 60.35,
+   "perf30": 23.31,
+   "perf60": -32.4,
    "currency": "USD",
    "name": "Hut 8 Corp.",
    "earnings": []
   },
   "RIOT": {
-   "price": 20.28,
-   "perf30": 44.65,
-   "perf60": 4.97,
+   "price": 19,
+   "perf30": 23.58,
+   "perf60": -1.68,
    "currency": "USD",
    "name": "Riot Platforms, Inc.",
    "earnings": []
   },
   "CLSK": {
-   "price": 5.64,
-   "perf30": -30.8,
-   "perf60": -54.81,
+   "price": 5.07,
+   "perf30": -25.37,
+   "perf60": -59.33,
    "currency": "USD",
    "name": "CleanSpark, Inc.",
    "earnings": []
   },
   "CORZ": {
-   "price": 12.75,
-   "perf30": -10.46,
-   "perf60": -23.19,
+   "price": 11.8,
+   "perf30": -7.56,
+   "perf60": -28.95,
    "currency": "USD",
    "name": "Core Scientific, Inc.",
    "earnings": []
   },
   "IREN": {
-   "price": 16.5,
-   "perf30": -32.53,
-   "perf60": -59.23,
+   "price": 14.73,
+   "perf30": -32.17,
+   "perf60": -63.62,
    "currency": "USD",
    "name": "IREN Limited",
    "earnings": []
   },
   "BLSH": {
-   "price": 17.85,
-   "perf30": -22.26,
-   "perf60": -48.03,
+   "price": 17.76,
+   "perf30": -23.22,
+   "perf60": -48.3,
    "currency": "USD",
    "name": "Bullish",
    "earnings": []
   },
   "BMNR": {
-   "price": 13.19,
-   "perf30": -35.75,
-   "perf60": -50.77,
+   "price": 12.44,
+   "perf30": -42.77,
+   "perf60": -53.58,
    "currency": "USD",
    "name": "Bitmine Immersion Technologies, Inc.",
    "earnings": [
@@ -2890,89 +2841,89 @@ window.LIVE = {
    ]
   },
   "CRCL": {
-   "price": 45.49,
-   "perf30": -39.52,
-   "perf60": -45.39,
+   "price": 44.98,
+   "perf30": -40.91,
+   "perf60": -46,
    "currency": "USD",
    "name": "Circle Internet Group",
    "earnings": []
   },
   "SRAD": {
-   "price": 12.76,
-   "perf30": -10.14,
-   "perf60": 5.63,
+   "price": 12.85,
+   "perf30": -11.32,
+   "perf60": 6.37,
    "currency": "USD",
    "name": "Sportradar Group AG",
    "earnings": []
   },
   "OKLO": {
-   "price": 23.03,
-   "perf30": -1.96,
-   "perf60": -35.97,
+   "price": 20.75,
+   "perf30": -6.17,
+   "perf60": -42.3,
    "currency": "USD",
    "name": "Oklo Inc.",
    "earnings": []
   },
   "SMR": {
-   "price": 3.91,
-   "perf30": -27.09,
-   "perf60": -49.02,
+   "price": 3.71,
+   "perf30": -27.68,
+   "perf60": -51.69,
    "currency": "USD",
    "name": "NuScale Power Corporation",
    "earnings": []
   },
   "DD": {
-   "price": 159.46,
-   "perf30": 3.91,
-   "perf60": 22.01,
+   "price": 161.44,
+   "perf30": 7.11,
+   "perf60": 23.53,
    "currency": "USD",
    "name": "DuPont de Nemours, Inc.",
    "earnings": []
   },
   "ECL": {
-   "price": 313.14,
-   "perf30": 2.78,
-   "perf60": 13.02,
+   "price": 313.55,
+   "perf30": -0.46,
+   "perf60": 13.17,
    "currency": "USD",
    "name": "Ecolab Inc.",
    "earnings": []
   },
   "ESI": {
-   "price": 33.85,
-   "perf30": -3.48,
-   "perf60": -9.83,
+   "price": 32.76,
+   "perf30": -2.02,
+   "perf60": -12.72,
    "currency": "USD",
    "name": "Element Solutions Inc",
    "earnings": []
   },
   "LIN": {
-   "price": 529.45,
-   "perf30": 3.5,
-   "perf60": 9.76,
+   "price": 528.52,
+   "perf30": 0.72,
+   "perf60": 9.57,
    "currency": "USD",
    "name": "Linde plc",
    "earnings": []
   },
   "MLM": {
-   "price": 557.78,
-   "perf30": 2.58,
-   "perf60": 14.89,
+   "price": 556.47,
+   "perf30": -0.02,
+   "perf60": 14.62,
    "currency": "USD",
    "name": "Martin Marietta Materials, Inc.",
    "earnings": []
   },
   "NUE": {
-   "price": 261.94,
-   "perf30": -4.24,
-   "perf60": 4.19,
+   "price": 271.26,
+   "perf30": 1.25,
+   "perf60": 7.9,
    "currency": "USD",
    "name": "Nucor Corporation",
    "earnings": []
   },
   "PKG": {
-   "price": 245.65,
-   "perf30": -3.65,
-   "perf60": 7.13,
+   "price": 246.25,
+   "perf30": -4.99,
+   "perf60": 7.39,
    "currency": "USD",
    "name": "Packaging Corporation of America",
    "earnings": [
@@ -2985,17 +2936,17 @@ window.LIVE = {
    ]
   },
   "PPG": {
-   "price": 124.15,
-   "perf30": 2.4,
-   "perf60": 17.93,
+   "price": 124.98,
+   "perf30": -1.8,
+   "perf60": 18.72,
    "currency": "USD",
    "name": "PPG Industries, Inc.",
    "earnings": []
   },
   "RPM": {
-   "price": 107.31,
-   "perf30": 1.86,
-   "perf60": 12.6,
+   "price": 108.5,
+   "perf30": -0.5,
+   "perf60": 13.85,
    "currency": "USD",
    "name": "RPM International Inc.",
    "earnings": [
@@ -3008,25 +2959,25 @@ window.LIVE = {
    ]
   },
   "SHW": {
-   "price": 358.61,
-   "perf30": 5.21,
-   "perf60": 12.61,
+   "price": 362.63,
+   "perf30": -0.24,
+   "perf60": 13.87,
    "currency": "USD",
    "name": "The Sherwin-Williams Company",
    "earnings": []
   },
   "APD": {
-   "price": 323.93,
-   "perf30": 3.5,
-   "perf60": 15.92,
+   "price": 319.15,
+   "perf30": 0.09,
+   "perf60": 14.21,
    "currency": "USD",
    "name": "Air Products and Chemicals, Inc.",
    "earnings": []
   },
   "DOW": {
-   "price": 29.19,
-   "perf30": -13.6,
-   "perf60": 2.4,
+   "price": 29.3,
+   "perf30": -10.41,
+   "perf60": 2.75,
    "currency": "USD",
    "name": "Dow Inc.",
    "earnings": [
@@ -3039,9 +2990,9 @@ window.LIVE = {
    ]
   },
   "FCX": {
-   "price": 53.97,
-   "perf30": -12.63,
-   "perf60": -25.66,
+   "price": 54.47,
+   "perf30": -12.99,
+   "perf60": -24.97,
    "currency": "USD",
    "name": "Freeport-McMoRan Inc.",
    "earnings": [
@@ -3054,9 +3005,9 @@ window.LIVE = {
    ]
   },
   "BHP": {
-   "price": 75.88,
-   "perf30": -2.88,
-   "perf60": -12.61,
+   "price": 76.2,
+   "perf30": -4.92,
+   "perf60": -12.24,
    "currency": "USD",
    "name": "BHP Group Limited",
    "earnings": [
@@ -3069,25 +3020,25 @@ window.LIVE = {
    ]
   },
   "ADC": {
-   "price": 71.47,
-   "perf30": 3.79,
-   "perf60": 8.98,
+   "price": 72.64,
+   "perf30": 3.83,
+   "perf60": 10.77,
    "currency": "USD",
    "name": "Agree Realty Corporation",
    "earnings": []
   },
   "AMT": {
-   "price": 182.37,
-   "perf30": -2.63,
-   "perf60": 12.39,
+   "price": 186.45,
+   "perf30": -4.31,
+   "perf60": 14.91,
    "currency": "USD",
    "name": "American Tower Corporation",
    "earnings": []
   },
   "DLR": {
-   "price": 171.54,
-   "perf30": -4.83,
-   "perf60": -4.63,
+   "price": 168.86,
+   "perf30": -8.67,
+   "perf60": -6.12,
    "currency": "USD",
    "name": "Digital Realty Trust, Inc.",
    "earnings": [
@@ -3100,33 +3051,33 @@ window.LIVE = {
    ]
   },
   "EQIX": {
-   "price": 1021,
-   "perf30": 0.65,
-   "perf60": -0.24,
+   "price": 1007.73,
+   "perf30": -4.4,
+   "perf60": -1.54,
    "currency": "USD",
    "name": "Equinix, Inc.",
    "earnings": []
   },
   "FRT": {
-   "price": 111.8,
-   "perf30": 0.14,
-   "perf60": 5.5,
+   "price": 112.78,
+   "perf30": -1.61,
+   "perf60": 6.43,
    "currency": "USD",
    "name": "Federal Realty Investment Trust",
    "earnings": []
   },
   "O": {
-   "price": 59.32,
-   "perf30": 3.17,
-   "perf60": 10.32,
+   "price": 60.13,
+   "perf30": 1.54,
+   "perf60": 11.83,
    "currency": "USD",
    "name": "Realty Income Corporation",
    "earnings": []
   },
   "PLD": {
-   "price": 127.53,
-   "perf30": -1.2,
-   "perf60": -0.43,
+   "price": 128.22,
+   "perf30": -2.39,
+   "perf60": 0.11,
    "currency": "USD",
    "name": "Prologis, Inc.",
    "earnings": [
@@ -3139,89 +3090,89 @@ window.LIVE = {
    ]
   },
   "PSA": {
-   "price": 334.34,
-   "perf30": 0.28,
-   "perf60": 18.7,
+   "price": 337.54,
+   "perf30": -1.52,
+   "perf60": 19.84,
    "currency": "USD",
    "name": "Public Storage",
    "earnings": []
   },
   "SPG": {
-   "price": 229.82,
-   "perf30": 3.49,
-   "perf60": 14.11,
+   "price": 231.76,
+   "perf30": 1.42,
+   "perf60": 15.07,
    "currency": "USD",
    "name": "Simon Property Group, Inc.",
    "earnings": []
   },
   "WELL": {
-   "price": 248.08,
-   "perf30": 2.87,
-   "perf60": 10.67,
+   "price": 253.04,
+   "perf30": 2.04,
+   "perf60": 12.88,
    "currency": "USD",
    "name": "Welltower Inc.",
    "earnings": []
   },
   "SUI": {
-   "price": 121.21,
-   "perf30": 5.13,
-   "perf60": 8.38,
+   "price": 122.1,
+   "perf30": 0.71,
+   "perf60": 9.17,
    "currency": "USD",
    "name": "Sun Communities, Inc.",
    "earnings": []
   },
   "ATO": {
-   "price": 172.58,
-   "perf30": -0.68,
-   "perf60": 9.19,
+   "price": 172.41,
+   "perf30": -2.29,
+   "perf60": 9.09,
    "currency": "USD",
    "name": "Atmos Energy Corporation",
    "earnings": []
   },
   "AWK": {
-   "price": 154.35,
-   "perf30": 5.42,
-   "perf60": 20.74,
+   "price": 156.68,
+   "perf30": 4.71,
+   "perf60": 22.56,
    "currency": "USD",
    "name": "American Water Works Company, Inc.",
    "earnings": []
   },
   "CEG": {
-   "price": 265.8,
-   "perf30": 0.91,
-   "perf60": -0.68,
+   "price": 252.85,
+   "perf30": 2.9,
+   "perf60": -5.52,
    "currency": "USD",
    "name": "Constellation Energy Corporation",
    "earnings": []
   },
   "CMS": {
-   "price": 70.99,
-   "perf30": 1.41,
-   "perf60": 10.86,
+   "price": 70.98,
+   "perf30": 0,
+   "perf60": 10.85,
    "currency": "USD",
    "name": "CMS Energy Corporation",
    "earnings": []
   },
   "DUK": {
-   "price": 131.32,
-   "perf30": 3.8,
-   "perf60": 15.35,
+   "price": 131.73,
+   "perf30": 1.65,
+   "perf60": 15.72,
    "currency": "USD",
    "name": "Duke Energy Corporation",
    "earnings": []
   },
   "ETR": {
-   "price": 110.32,
-   "perf30": 1.29,
-   "perf60": 9.42,
+   "price": 109.79,
+   "perf30": -1.89,
+   "perf60": 8.9,
    "currency": "USD",
    "name": "Entergy Corporation",
    "earnings": []
   },
   "NEE": {
-   "price": 87.67,
-   "perf30": 3.95,
-   "perf60": 14.93,
+   "price": 87.31,
+   "perf30": -1.29,
+   "perf60": 14.45,
    "currency": "USD",
    "name": "NextEra Energy, Inc.",
    "earnings": [
@@ -3234,57 +3185,57 @@ window.LIVE = {
    ]
   },
   "NJR": {
-   "price": 54.97,
-   "perf30": 2.47,
-   "perf60": 8.01,
+   "price": 55.78,
+   "perf30": 1.31,
+   "perf60": 9.61,
    "currency": "USD",
    "name": "New Jersey Resources Corporation",
    "earnings": []
   },
   "SO": {
-   "price": 96.11,
-   "perf30": 2.52,
-   "perf60": 14.7,
+   "price": 95.72,
+   "perf30": 2.79,
+   "perf60": 14.24,
    "currency": "USD",
    "name": "The Southern Company",
    "earnings": []
   },
   "WEC": {
-   "price": 119.34,
-   "perf30": 3.41,
-   "perf60": 17.81,
+   "price": 118.95,
+   "perf30": 0.71,
+   "perf60": 17.42,
    "currency": "USD",
    "name": "WEC Energy Group, Inc.",
    "earnings": []
   },
   "BEPC": {
-   "price": 34.91,
-   "perf30": 13.53,
-   "perf60": 23.27,
+   "price": 34.65,
+   "perf30": 9.79,
+   "perf60": 22.35,
    "currency": "USD",
    "name": "Brookfield Renewable Corporation",
    "earnings": []
   },
   "FERG": {
-   "price": 259.6,
-   "perf30": 7.28,
-   "perf60": 16.45,
+   "price": 258.16,
+   "perf30": 3.87,
+   "perf60": 15.8,
    "currency": "USD",
    "name": "Ferguson Enterprises Inc.",
    "earnings": []
   },
   "MKL": {
-   "price": 1901.18,
-   "perf30": 0.15,
-   "perf60": 10.11,
+   "price": 1903.85,
+   "perf30": -2.59,
+   "perf60": 10.27,
    "currency": "USD",
    "name": "Markel Group Inc.",
    "earnings": []
   },
   "NVS": {
-   "price": 153.66,
-   "perf30": -3.52,
-   "perf60": 9.03,
+   "price": 155.8,
+   "perf30": -5.56,
+   "perf60": 10.55,
    "currency": "USD",
    "name": "Novartis AG",
    "earnings": [
@@ -3297,17 +3248,17 @@ window.LIVE = {
    ]
   },
   "CBRE": {
-   "price": 134.68,
-   "perf30": -0.62,
-   "perf60": 4.08,
+   "price": 135.85,
+   "perf30": -3.73,
+   "perf60": 4.99,
    "currency": "USD",
    "name": "CBRE Group, Inc.",
    "earnings": []
   },
   "INFQ": {
-   "price": 10.31,
-   "perf30": 22.1,
-   "perf60": -18.6,
+   "price": 9.81,
+   "perf30": 14.66,
+   "perf60": -22.47,
    "currency": "USD",
    "name": "Infleqtion, Inc.",
    "earnings": []
@@ -3321,17 +3272,17 @@ window.LIVE = {
    "earnings": []
   },
   "P": {
-   "price": 119.68,
-   "perf30": 1.72,
-   "perf60": -16.82,
+   "price": 113.42,
+   "perf30": 1.48,
+   "perf60": -21.17,
    "currency": "USD",
    "name": "Everpure, Inc.",
    "earnings": []
   },
   "QNT": {
-   "price": 56.24,
-   "perf30": 72.67,
-   "perf60": 23.52,
+   "price": 57.72,
+   "perf30": 76.24,
+   "perf60": 26.77,
    "currency": "USD",
    "name": "Quantinuum Inc.",
    "earnings": [
