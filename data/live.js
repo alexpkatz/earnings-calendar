@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-08T00:02:45.255Z",
+ "refreshedAt": "2026-12-08T05:49:31.474Z",
  "data": {
   "DIS": {
    "price": 132.94,
@@ -1628,9 +1628,9 @@ window.LIVE = {
    "earnings": []
   },
   "HON": {
-   "price": 230.24,
-   "perf30": 4.63,
-   "perf60": 11.44,
+   "price": 230.25,
+   "perf30": 4.64,
+   "perf60": 11.45,
    "currency": "USD",
    "name": "Honeywell International Inc.",
    "earnings": [
