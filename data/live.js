@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-08T22:05:04.174Z",
+ "refreshedAt": "2026-12-09T02:57:05.730Z",
  "data": {
   "DIS": {
    "price": 133.07,
@@ -137,12 +137,6 @@ window.LIVE = {
      "time": "BMO",
      "estimated": true,
      "source": "MarketChameleon"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "BMO",
-     "estimated": false,
-     "source": "Nasdaq"
     }
    ]
   },
@@ -1846,8 +1840,8 @@ window.LIVE = {
    "earnings": []
   },
   "LRCX": {
-   "price": 188.96,
-   "perf30": -14.62,
+   "price": 188.97,
+   "perf30": -14.61,
    "perf60": -40.73,
    "currency": "USD",
    "name": "Lam Research Corporation",
@@ -1989,14 +1983,7 @@ window.LIVE = {
    "perf60": -17.68,
    "currency": "USD",
    "name": "Synopsys, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-08",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "TXN": {
    "price": 276.17,
@@ -2288,8 +2275,8 @@ window.LIVE = {
    "earnings": []
   },
   "FTNT": {
-   "price": 184.55,
-   "perf30": 50.69,
+   "price": 184.56,
+   "perf30": 50.7,
    "perf60": -5.23,
    "currency": "USD",
    "name": "Fortinet, Inc.",
@@ -2587,14 +2574,7 @@ window.LIVE = {
    "perf60": 26.1,
    "currency": "USD",
    "name": "SailPoint, Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-08",
-     "time": "BMO",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "SANM": {
    "price": 154.09,
@@ -3010,14 +2990,7 @@ window.LIVE = {
    "perf60": -12.12,
    "currency": "USD",
    "name": "BHP Group Limited",
-   "earnings": [
-    {
-     "date": "2026-12-08",
-     "time": null,
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "ADC": {
    "price": 72.43,
