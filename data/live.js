@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-09T02:57:05.730Z",
+ "refreshedAt": "2026-12-10T01:06:26.890Z",
  "data": {
   "DIS": {
    "price": 133.07,
@@ -1497,8 +1497,8 @@ window.LIVE = {
      "source": "CoinCodex"
     },
     {
-     "date": "2026-12-18",
-     "time": null,
+     "date": "2026-12-22",
+     "time": "BMO",
      "estimated": false,
      "source": "Nasdaq"
     }
@@ -1730,14 +1730,7 @@ window.LIVE = {
    "perf60": -13.69,
    "currency": "USD",
    "name": "Broadcom Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-09",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "CDNS": {
    "price": 307,
@@ -2059,14 +2052,7 @@ window.LIVE = {
    "perf60": -8.95,
    "currency": "USD",
    "name": "Adobe Inc.",
-   "earnings": [
-    {
-     "date": "2026-12-09",
-     "time": "AMC",
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "ADSK": {
    "price": 240.1,
@@ -2990,7 +2976,14 @@ window.LIVE = {
    "perf60": -12.12,
    "currency": "USD",
    "name": "BHP Group Limited",
-   "earnings": []
+   "earnings": [
+    {
+     "date": "2026-12-15",
+     "time": null,
+     "estimated": false,
+     "source": "Nasdaq"
+    }
+   ]
   },
   "ADC": {
    "price": 72.43,
