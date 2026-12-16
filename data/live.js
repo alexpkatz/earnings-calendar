@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-16T04:52:43.673Z",
+ "refreshedAt": "2026-12-16T08:11:50.605Z",
  "data": {
   "DIS": {
    "price": 132.21,
