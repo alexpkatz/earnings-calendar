@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-15T13:30:40.890Z",
+ "refreshedAt": "2026-12-16T04:52:43.673Z",
  "data": {
   "DIS": {
    "price": 132.21,
@@ -2956,14 +2956,7 @@ window.LIVE = {
    "perf60": -14.7,
    "currency": "USD",
    "name": "BHP Group Limited",
-   "earnings": [
-    {
-     "date": "2026-12-15",
-     "time": null,
-     "estimated": false,
-     "source": "Nasdaq"
-    }
-   ]
+   "earnings": []
   },
   "ADC": {
    "price": 73.46,
