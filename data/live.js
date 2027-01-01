@@ -1,5 +1,5 @@
 window.LIVE = {
- "refreshedAt": "2026-12-31T22:53:14.790Z",
+ "refreshedAt": "2027-01-01T18:30:35.292Z",
  "data": {
   "DIS": {
    "price": 133.12,
@@ -65,7 +65,7 @@ window.LIVE = {
   },
   "TMUS": {
    "price": 168.82,
-   "perf30": -0.88,
+   "perf30": -0.87,
    "perf60": 5.41,
    "currency": "USD",
    "name": "T-Mobile US, Inc.",
